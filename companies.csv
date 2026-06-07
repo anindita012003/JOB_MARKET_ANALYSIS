@@ -1,0 +1,16 @@
+company_id,company_name,industry,company_size
+1,TCS,IT Services,Enterprise
+2,Infosys,IT Services,Enterprise
+3,Wipro,IT Services,Enterprise
+4,Accenture,Consulting,Enterprise
+5,Cognizant,IT Services,Enterprise
+6,Capgemini,Consulting,Enterprise
+7,Amazon,E-commerce,Enterprise
+8,Flipkart,E-commerce,Large
+9,Deloitte,Consulting,Enterprise
+10,EY,Consulting,Enterprise
+11,PwC,Consulting,Enterprise
+12,KPMG,Consulting,Enterprise
+13,HCL,IT Services,Enterprise
+14,Tech Mahindra,IT Services,Enterprise
+15,IBM,Technology,Enterprise

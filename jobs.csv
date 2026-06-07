@@ -1,0 +1,501 @@
+job_id,company_name,job_title,location,salary_min,salary_max,experience_level,job_type,remote_type,education,posting_date
+1001,PwC,Data Analyst,Kolkata,864196,1081222,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-10
+1002,Infosys,Business Analyst,Pune,397127,601375,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-08
+1003,KPMG,BI Analyst,Mumbai,840758,1053644,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-05-13
+1004,Deloitte,Data Analyst,Delhi,394714,648423,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-03-05
+1005,Infosys,Business Analyst,Bengaluru,1372869,1710586,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-25
+1006,KPMG,Business Analyst,Hyderabad,1399471,1641001,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-01-14
+1007,HCL,Data Scientist,Delhi,817350,1027965,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-03-17
+1008,Cognizant,Business Analyst,Pune,995825,1402316,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-23
+1009,TCS,Data Analyst,Hyderabad,628384,949717,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-02-27
+1010,Infosys,Reporting Analyst,Chennai,829242,1083120,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-09
+1011,Deloitte,Data Analyst,Chennai,490065,786103,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-01-21
+1012,Infosys,Data Scientist,Chennai,465184,691470,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-05-15
+1013,Cognizant,Reporting Analyst,Delhi,591373,1087349,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-15
+1014,Accenture,Business Analyst,Bengaluru,805514,1213957,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-06
+1015,IBM,Data Analyst,Mumbai,384782,609564,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-01
+1016,HCL,BI Analyst,Delhi,474726,625545,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-07
+1017,Capgemini,Data Analyst,Pune,499862,881030,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-17
+1018,HCL,Reporting Analyst,Bengaluru,420955,804378,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-04-06
+1019,IBM,Data Analyst,Hyderabad,1300565,1605258,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-24
+1020,TCS,Reporting Analyst,Gurugram,446077,710496,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-01-07
+1021,Infosys,Reporting Analyst,Bengaluru,555847,718702,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-08
+1022,Capgemini,Data Scientist,Pune,862570,1101828,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-16
+1023,EY,Data Analyst,Bengaluru,582614,821655,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-19
+1024,EY,Reporting Analyst,Kolkata,973903,1128212,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-07
+1025,Cognizant,Reporting Analyst,Pune,853371,1313817,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-27
+1026,Capgemini,Business Analyst,Chennai,644309,975958,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-16
+1027,TCS,Data Scientist,Gurugram,562666,729484,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-04
+1028,Capgemini,Reporting Analyst,Delhi,512059,697256,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-30
+1029,Wipro,Data Analyst,Delhi,373388,590007,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-08
+1030,Cognizant,Data Analyst,Chennai,968160,1335235,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-19
+1031,Infosys,Reporting Analyst,Delhi,990983,1255440,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-26
+1032,TCS,BI Analyst,Kolkata,545478,871602,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-13
+1033,Amazon,Data Scientist,Delhi,945335,1112070,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-17
+1034,Cognizant,Data Scientist,Pune,1452039,1870104,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-06
+1035,Wipro,Data Analyst,Chennai,824480,1318292,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-18
+1036,Flipkart,Reporting Analyst,Bengaluru,1408643,1838821,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-09
+1037,HCL,BI Analyst,Pune,632429,1003988,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-14
+1038,HCL,BI Analyst,Gurugram,1443621,1777408,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-02-04
+1039,Cognizant,BI Analyst,Bengaluru,861471,1103927,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-18
+1040,KPMG,Business Analyst,Pune,358755,672454,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-06
+1041,Amazon,BI Analyst,Kolkata,878279,1373316,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-19
+1042,TCS,BI Analyst,Mumbai,1489839,1676369,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-28
+1043,Infosys,BI Analyst,Hyderabad,1347639,1474002,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-14
+1044,HCL,BI Analyst,Chennai,373288,483450,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-05-23
+1045,Accenture,Data Analyst,Hyderabad,483088,831370,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-12
+1046,HCL,Business Analyst,Chennai,401698,515160,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2025-12-14
+1047,Tech Mahindra,Reporting Analyst,Bengaluru,341017,720328,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-03-03
+1048,Tech Mahindra,BI Analyst,Noida,363645,653535,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-27
+1049,Tech Mahindra,Reporting Analyst,Chennai,864355,1009791,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-04
+1050,Wipro,BI Analyst,Pune,867725,1146160,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2025-12-08
+1051,KPMG,BI Analyst,Noida,631039,980648,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-01-31
+1052,Cognizant,Reporting Analyst,Mumbai,1445089,1823444,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-16
+1053,Infosys,Business Analyst,Mumbai,444741,825688,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-17
+1054,Infosys,Business Analyst,Chennai,544602,738681,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-20
+1055,KPMG,Business Analyst,Noida,253215,654189,Fresher,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-03
+1056,Amazon,BI Analyst,Bengaluru,289774,467996,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-15
+1057,Flipkart,BI Analyst,Chennai,1380053,1778178,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-31
+1058,PwC,Data Analyst,Hyderabad,495564,884966,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-06-05
+1059,KPMG,Data Scientist,Noida,430193,652574,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-06
+1060,IBM,Data Scientist,Hyderabad,265633,452624,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-11
+1061,Deloitte,Reporting Analyst,Noida,1321087,1734630,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-15
+1062,TCS,Business Analyst,Noida,1372917,1568069,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-25
+1063,Infosys,Business Analyst,Mumbai,1481842,1841610,5+ Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-23
+1064,Capgemini,Data Analyst,Delhi,422401,806876,Fresher,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-23
+1065,HCL,Data Analyst,Pune,943974,1112662,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-09
+1066,TCS,Reporting Analyst,Delhi,308903,468389,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-22
+1067,Tech Mahindra,BI Analyst,Noida,569743,958764,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-18
+1068,Tech Mahindra,Data Analyst,Chennai,953862,1357908,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-28
+1069,Tech Mahindra,Business Analyst,Pune,1361226,1676590,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-04
+1070,EY,Data Scientist,Bengaluru,1326138,1701887,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-04-30
+1071,KPMG,BI Analyst,Bengaluru,976778,1356549,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-27
+1072,IBM,Data Scientist,Pune,363763,515375,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-05-11
+1073,Cognizant,Data Scientist,Mumbai,1338160,1566189,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-12
+1074,Flipkart,Reporting Analyst,Hyderabad,570887,1005332,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-01
+1075,Infosys,BI Analyst,Mumbai,967493,1289953,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-09
+1076,EY,Data Scientist,Chennai,805751,1250852,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-06-03
+1077,EY,Data Scientist,Pune,612762,844162,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-19
+1078,TCS,Reporting Analyst,Mumbai,473627,728349,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-19
+1079,Tech Mahindra,Business Analyst,Chennai,1377369,1868781,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-06
+1080,Capgemini,Data Analyst,Delhi,319326,700644,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-03
+1081,TCS,Reporting Analyst,Gurugram,959929,1175989,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-25
+1082,Cognizant,BI Analyst,Bengaluru,311551,693380,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-09
+1083,Infosys,BI Analyst,Delhi,808576,1270481,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-12
+1084,Cognizant,Business Analyst,Bengaluru,1324031,1771512,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2025-12-24
+1085,HCL,Reporting Analyst,Pune,395282,603892,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-07
+1086,Deloitte,Data Scientist,Hyderabad,423292,536808,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-03-06
+1087,TCS,Business Analyst,Delhi,445471,578793,Fresher,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-05
+1088,KPMG,Reporting Analyst,Chennai,1468647,1584978,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-23
+1089,EY,Business Analyst,Bengaluru,522093,949415,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-01-16
+1090,EY,BI Analyst,Bengaluru,421629,862896,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-11
+1091,KPMG,Data Analyst,Mumbai,1381926,1830634,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-27
+1092,KPMG,Data Scientist,Hyderabad,403738,798171,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-16
+1093,Cognizant,Reporting Analyst,Chennai,827158,1230153,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-27
+1094,EY,Business Analyst,Delhi,409644,854537,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-29
+1095,Wipro,Business Analyst,Delhi,287191,775672,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-05-13
+1096,Capgemini,Data Scientist,Mumbai,263791,445359,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-24
+1097,EY,BI Analyst,Delhi,856510,1352317,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-03-09
+1098,Amazon,Reporting Analyst,Kolkata,303588,561618,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-04-01
+1099,Wipro,BI Analyst,Gurugram,581140,974072,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-18
+1100,EY,BI Analyst,Delhi,1375894,1536278,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-03-14
+1101,Tech Mahindra,Data Analyst,Pune,1454369,1764320,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-02-24
+1102,Deloitte,Data Analyst,Gurugram,541586,825663,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-29
+1103,EY,Business Analyst,Bengaluru,614613,973672,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-08
+1104,Infosys,BI Analyst,Noida,872004,1282078,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-27
+1105,TCS,Data Scientist,Chennai,418995,566336,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-01-27
+1106,PwC,Business Analyst,Mumbai,1431430,1610524,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-10
+1107,KPMG,BI Analyst,Noida,545393,840874,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-21
+1108,Infosys,Reporting Analyst,Delhi,866059,1345503,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-28
+1109,KPMG,BI Analyst,Hyderabad,331155,724191,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-03-13
+1110,Deloitte,Data Scientist,Kolkata,880967,1075476,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-01
+1111,Tech Mahindra,Data Analyst,Gurugram,423520,700081,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-04
+1112,Capgemini,Business Analyst,Noida,997234,1489682,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-20
+1113,Flipkart,Data Scientist,Delhi,1342482,1547181,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-02
+1114,IBM,Data Analyst,Gurugram,324727,468701,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-10
+1115,IBM,Data Analyst,Delhi,353928,717124,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-27
+1116,IBM,Data Analyst,Mumbai,486070,606151,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-09
+1117,TCS,Data Scientist,Pune,593865,1075145,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-17
+1118,TCS,Business Analyst,Delhi,1316464,1474585,5+ Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-19
+1119,KPMG,Business Analyst,Chennai,1300410,1722747,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-10
+1120,Deloitte,Reporting Analyst,Gurugram,352355,698841,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-02-26
+1121,KPMG,Data Analyst,Mumbai,461622,746328,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-23
+1122,Infosys,BI Analyst,Kolkata,852845,975812,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-03-17
+1123,HCL,Business Analyst,Chennai,812531,1256323,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-05
+1124,Flipkart,BI Analyst,Mumbai,821656,1302856,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-15
+1125,Capgemini,Data Scientist,Chennai,1457973,1934235,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-11
+1126,HCL,Data Analyst,Bengaluru,1395239,1764243,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-26
+1127,Wipro,Data Analyst,Pune,894935,1195660,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-02
+1128,HCL,Data Analyst,Hyderabad,904342,1169170,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-03
+1129,Amazon,Reporting Analyst,Bengaluru,868233,1337351,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-31
+1130,Infosys,BI Analyst,Hyderabad,1323013,1780540,5+ Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-03-09
+1131,Tech Mahindra,Business Analyst,Hyderabad,933367,1150934,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-05-01
+1132,Flipkart,Reporting Analyst,Hyderabad,267235,529392,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-03
+1133,Flipkart,BI Analyst,Gurugram,833642,1222683,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-20
+1134,Cognizant,Business Analyst,Hyderabad,985947,1204158,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-03-25
+1135,Wipro,Data Scientist,Gurugram,381746,817808,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-01-08
+1136,Tech Mahindra,Data Analyst,Bengaluru,418153,820547,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-04-13
+1137,Flipkart,Business Analyst,Delhi,918893,1057151,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-26
+1138,Capgemini,Data Scientist,Mumbai,1334279,1833086,5+ Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-13
+1139,Cognizant,BI Analyst,Pune,475378,601909,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-30
+1140,Flipkart,Reporting Analyst,Noida,1380882,1741647,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-02-25
+1141,Flipkart,Reporting Analyst,Noida,940690,1044977,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-02
+1142,TCS,Reporting Analyst,Gurugram,545033,935081,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-27
+1143,Capgemini,Data Scientist,Gurugram,997909,1173546,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-01-26
+1144,HCL,BI Analyst,Gurugram,1339043,1756898,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-03-14
+1145,Tech Mahindra,Reporting Analyst,Gurugram,1485791,1880925,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-06-01
+1146,IBM,Data Analyst,Noida,971859,1375146,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-05-23
+1147,Accenture,Data Analyst,Bengaluru,454964,786195,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-28
+1148,KPMG,Data Analyst,Hyderabad,597033,867452,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-22
+1149,PwC,Data Scientist,Noida,514623,760902,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-09
+1150,Deloitte,Data Scientist,Chennai,400333,855077,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-24
+1151,IBM,BI Analyst,Chennai,1356095,1562036,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-13
+1152,PwC,Reporting Analyst,Pune,463760,616292,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-05
+1153,IBM,Business Analyst,Delhi,1425160,1866229,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-15
+1154,Amazon,Business Analyst,Kolkata,1429861,1627541,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-27
+1155,IBM,Data Scientist,Chennai,1468116,1852961,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-02
+1156,PwC,Data Scientist,Hyderabad,443099,719842,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2025-12-15
+1157,Infosys,BI Analyst,Bengaluru,486860,837183,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-06-04
+1158,EY,Reporting Analyst,Kolkata,971359,1259867,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-05-21
+1159,PwC,Reporting Analyst,Chennai,417434,672118,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-04-10
+1160,Amazon,Reporting Analyst,Noida,649716,879459,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-05-16
+1161,IBM,Reporting Analyst,Pune,493132,765160,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-07
+1162,HCL,Data Analyst,Noida,584544,902346,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-05-22
+1163,KPMG,Business Analyst,Bengaluru,361069,641701,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-18
+1164,Amazon,Business Analyst,Hyderabad,1398162,1698691,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-01
+1165,PwC,Data Scientist,Bengaluru,590839,896914,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-09
+1166,Amazon,Reporting Analyst,Delhi,514883,856383,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-03-27
+1167,Accenture,Business Analyst,Bengaluru,405698,523301,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2025-12-15
+1168,Accenture,Reporting Analyst,Pune,286735,650921,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-09
+1169,PwC,Reporting Analyst,Pune,1378774,1623033,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-01-05
+1170,TCS,Data Scientist,Delhi,982533,1300807,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-03-21
+1171,Wipro,BI Analyst,Kolkata,1409185,1801363,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-02-26
+1172,Tech Mahindra,Data Scientist,Bengaluru,463510,704261,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-02
+1173,Accenture,BI Analyst,Pune,879478,987517,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-05-06
+1174,HCL,Data Scientist,Delhi,1439893,1880009,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-31
+1175,Tech Mahindra,Data Scientist,Pune,882030,1199048,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-04-10
+1176,Wipro,Business Analyst,Mumbai,549572,948305,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-16
+1177,HCL,Data Scientist,Hyderabad,638825,1025372,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-18
+1178,HCL,Data Analyst,Delhi,615334,836671,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-04-28
+1179,TCS,Reporting Analyst,Noida,1304123,1407589,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-20
+1180,Cognizant,Data Analyst,Gurugram,1346993,1503100,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-04-28
+1181,Cognizant,BI Analyst,Bengaluru,906437,1247084,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-09
+1182,Amazon,BI Analyst,Delhi,1314710,1748549,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-04-23
+1183,IBM,Reporting Analyst,Kolkata,505421,968379,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-28
+1184,EY,Data Analyst,Hyderabad,804104,1012714,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-02-24
+1185,EY,BI Analyst,Gurugram,900622,1396778,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-11
+1186,Amazon,Business Analyst,Bengaluru,958641,1380483,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-14
+1187,Accenture,Data Scientist,Gurugram,1413206,1610586,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-18
+1188,Wipro,BI Analyst,Hyderabad,1383015,1672125,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-06-04
+1189,Wipro,BI Analyst,Noida,1327077,1440845,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-15
+1190,TCS,Data Scientist,Delhi,1322203,1802229,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-10
+1191,Cognizant,Data Scientist,Noida,466585,654249,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-18
+1192,PwC,BI Analyst,Pune,1328042,1499077,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-24
+1193,Tech Mahindra,Reporting Analyst,Hyderabad,884060,1300316,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-02-03
+1194,HCL,Business Analyst,Mumbai,1373479,1679490,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-12
+1195,KPMG,BI Analyst,Pune,1376370,1839615,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-15
+1196,KPMG,BI Analyst,Delhi,367720,781209,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-23
+1197,PwC,Data Scientist,Hyderabad,397644,835826,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-23
+1198,Deloitte,Reporting Analyst,Gurugram,566858,863004,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-14
+1199,Amazon,Data Analyst,Bengaluru,541312,804832,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-14
+1200,Cognizant,Data Analyst,Bengaluru,339935,779657,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-04-24
+1201,Deloitte,BI Analyst,Noida,556180,986355,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-24
+1202,Amazon,Data Analyst,Pune,522966,1017401,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-09
+1203,Accenture,BI Analyst,Bengaluru,975820,1332450,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-03-17
+1204,EY,Business Analyst,Chennai,426189,596416,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-04-05
+1205,EY,Business Analyst,Delhi,1348694,1703849,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-10
+1206,Wipro,Data Scientist,Noida,344119,449143,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-04-17
+1207,Tech Mahindra,BI Analyst,Noida,471671,868102,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-03-23
+1208,Wipro,BI Analyst,Noida,400133,560010,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-03-04
+1209,Amazon,Data Analyst,Pune,808449,1144238,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-14
+1210,Wipro,Business Analyst,Pune,399441,683369,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-04
+1211,Wipro,BI Analyst,Kolkata,971939,1138464,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-03
+1212,Wipro,Reporting Analyst,Chennai,1398349,1735322,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-13
+1213,TCS,Data Analyst,Noida,816601,1196793,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-16
+1214,Deloitte,Reporting Analyst,Hyderabad,1390109,1847962,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-05-11
+1215,Accenture,Business Analyst,Chennai,521832,670769,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-02
+1216,Amazon,Data Scientist,Pune,1471831,1619645,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-06-05
+1217,TCS,Data Analyst,Mumbai,360707,824579,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-18
+1218,Capgemini,Data Scientist,Hyderabad,1497435,1667241,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-30
+1219,Flipkart,Data Scientist,Pune,557927,980928,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-11
+1220,Capgemini,BI Analyst,Mumbai,514955,760165,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-03
+1221,Amazon,Data Scientist,Kolkata,579731,882046,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-01-29
+1222,Wipro,BI Analyst,Delhi,943224,1401282,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-18
+1223,Accenture,Data Analyst,Kolkata,1432804,1683006,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-01-28
+1224,Cognizant,Data Analyst,Gurugram,490731,871953,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-06
+1225,Accenture,Data Analyst,Delhi,368848,789867,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-03-18
+1226,Flipkart,Data Scientist,Gurugram,843768,1138734,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-29
+1227,Deloitte,Data Analyst,Chennai,380062,718716,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-22
+1228,IBM,Reporting Analyst,Bengaluru,644191,1010961,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-06-02
+1229,Wipro,Data Analyst,Gurugram,1358855,1627571,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-16
+1230,Accenture,Reporting Analyst,Kolkata,1318068,1661911,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-14
+1231,Accenture,Data Scientist,Chennai,571615,864696,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-16
+1232,Deloitte,Data Scientist,Kolkata,800383,1298280,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-19
+1233,Flipkart,Data Analyst,Hyderabad,824386,947402,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-02-20
+1234,Tech Mahindra,BI Analyst,Bengaluru,364028,811339,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-03-23
+1235,Accenture,Data Analyst,Pune,603277,760410,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-04-24
+1236,Flipkart,Data Scientist,Noida,831434,978840,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-20
+1237,KPMG,Business Analyst,Mumbai,1434600,1560264,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-31
+1238,Infosys,BI Analyst,Bengaluru,481838,588106,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-05-03
+1239,TCS,Data Analyst,Pune,1333761,1481984,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-05-26
+1240,Amazon,BI Analyst,Hyderabad,856286,1054407,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-11
+1241,Flipkart,BI Analyst,Gurugram,1315985,1461976,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-01
+1242,Capgemini,BI Analyst,Gurugram,1390186,1786750,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-26
+1243,HCL,Data Scientist,Kolkata,1438787,1726184,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-26
+1244,Deloitte,Data Analyst,Pune,1393009,1584084,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-01-05
+1245,EY,Business Analyst,Pune,1442114,1704146,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-27
+1246,TCS,Reporting Analyst,Noida,336962,758945,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-03-10
+1247,HCL,Data Analyst,Gurugram,819013,1114882,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-24
+1248,Wipro,BI Analyst,Noida,845666,1316433,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-30
+1249,KPMG,Data Scientist,Hyderabad,641058,742000,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-25
+1250,PwC,Reporting Analyst,Bengaluru,1336868,1610495,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-06
+1251,Cognizant,Business Analyst,Pune,341876,576438,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-06-05
+1252,IBM,BI Analyst,Noida,1392073,1778346,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-03
+1253,TCS,Data Scientist,Chennai,269451,548656,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-25
+1254,KPMG,Data Analyst,Delhi,609204,936850,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-05-11
+1255,Cognizant,Data Scientist,Pune,263011,569004,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-01-31
+1256,Cognizant,Reporting Analyst,Noida,475424,588916,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-24
+1257,Flipkart,Data Scientist,Bengaluru,1348465,1642986,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-19
+1258,EY,Data Analyst,Hyderabad,272467,722765,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-20
+1259,Deloitte,BI Analyst,Pune,1378342,1519737,5+ Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-05-28
+1260,HCL,Business Analyst,Hyderabad,360985,502072,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-15
+1261,Amazon,Reporting Analyst,Delhi,872404,1244870,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-08
+1262,HCL,Data Analyst,Chennai,907712,1146195,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-01
+1263,PwC,BI Analyst,Kolkata,1386899,1848927,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-02-04
+1264,Tech Mahindra,BI Analyst,Bengaluru,485228,742766,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-15
+1265,Accenture,BI Analyst,Noida,814734,1184883,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-03-18
+1266,Tech Mahindra,Data Analyst,Pune,369655,496162,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-04-16
+1267,TCS,Business Analyst,Mumbai,1455724,1789610,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-06
+1268,Amazon,Data Analyst,Hyderabad,508025,947438,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-04-14
+1269,IBM,Business Analyst,Hyderabad,308659,540984,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-23
+1270,Flipkart,Data Scientist,Gurugram,1453219,1606860,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2025-12-18
+1271,Infosys,BI Analyst,Bengaluru,872478,1308334,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-31
+1272,Tech Mahindra,Reporting Analyst,Delhi,978456,1151819,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-20
+1273,EY,Reporting Analyst,Pune,990460,1464470,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-01-20
+1274,IBM,Reporting Analyst,Hyderabad,825586,1172410,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-31
+1275,Accenture,Data Scientist,Delhi,897434,1134042,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-07
+1276,Flipkart,Business Analyst,Gurugram,428440,728544,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-20
+1277,Amazon,Reporting Analyst,Noida,532938,1008154,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-02-01
+1278,Cognizant,Business Analyst,Hyderabad,578339,724498,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-02-14
+1279,Accenture,Data Scientist,Kolkata,998403,1376817,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-14
+1280,Cognizant,Business Analyst,Bengaluru,1431946,1840578,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-05-20
+1281,EY,Reporting Analyst,Mumbai,1480035,1650179,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-06
+1282,KPMG,Business Analyst,Pune,404584,769157,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-03-04
+1283,EY,Data Analyst,Kolkata,421328,531678,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-07
+1284,Wipro,Business Analyst,Kolkata,910328,1357230,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-01-23
+1285,KPMG,Reporting Analyst,Bengaluru,829887,985599,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-01
+1286,Cognizant,Business Analyst,Kolkata,1354445,1815262,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-06
+1287,Tech Mahindra,Reporting Analyst,Noida,473614,841894,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-11
+1288,TCS,Data Analyst,Hyderabad,326170,615026,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-16
+1289,PwC,Business Analyst,Mumbai,914744,1340749,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-05-13
+1290,Cognizant,BI Analyst,Noida,1470091,1657531,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-09
+1291,HCL,Reporting Analyst,Noida,610254,909352,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-05-29
+1292,TCS,Data Analyst,Chennai,803240,1272636,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-01-09
+1293,Amazon,Business Analyst,Noida,973987,1428560,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-28
+1294,Tech Mahindra,BI Analyst,Noida,469625,963590,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-05
+1295,Tech Mahindra,Business Analyst,Bengaluru,1416441,1816876,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-29
+1296,TCS,Reporting Analyst,Gurugram,273827,690603,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-03-20
+1297,Tech Mahindra,Data Analyst,Pune,1387024,1780704,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-04
+1298,Capgemini,Data Scientist,Chennai,984050,1139793,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-01-30
+1299,Accenture,Data Analyst,Delhi,569811,769729,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-09
+1300,EY,Reporting Analyst,Hyderabad,1301137,1679200,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-15
+1301,Infosys,BI Analyst,Mumbai,1409750,1829038,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-03-27
+1302,KPMG,Reporting Analyst,Chennai,986613,1472918,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-11
+1303,KPMG,Business Analyst,Gurugram,986214,1146719,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-03
+1304,TCS,BI Analyst,Hyderabad,425703,555380,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-25
+1305,HCL,Reporting Analyst,Kolkata,918644,1072373,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-01-13
+1306,Deloitte,Data Scientist,Kolkata,1401595,1719995,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-15
+1307,Tech Mahindra,Business Analyst,Mumbai,640031,841479,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-21
+1308,Amazon,Data Analyst,Delhi,945908,1184445,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-01-07
+1309,IBM,Data Scientist,Kolkata,928594,1328841,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-18
+1310,Deloitte,Business Analyst,Delhi,1324102,1607289,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-18
+1311,Tech Mahindra,Data Analyst,Bengaluru,916828,1142839,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-28
+1312,Amazon,Data Scientist,Gurugram,806476,1177463,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-26
+1313,Infosys,Business Analyst,Gurugram,414346,548672,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2025-12-26
+1314,PwC,Data Analyst,Hyderabad,370383,846228,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-05-14
+1315,Infosys,Reporting Analyst,Pune,906858,1210298,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-22
+1316,EY,Data Analyst,Kolkata,343768,707399,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-12
+1317,Tech Mahindra,Data Analyst,Noida,589845,805117,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-02-25
+1318,Tech Mahindra,Reporting Analyst,Hyderabad,260950,363587,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-25
+1319,Amazon,Reporting Analyst,Hyderabad,498232,713988,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-17
+1320,Tech Mahindra,Reporting Analyst,Noida,326192,778348,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-11
+1321,Wipro,Business Analyst,Bengaluru,962402,1099001,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-01
+1322,Amazon,Business Analyst,Kolkata,864533,1080676,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-23
+1323,Capgemini,Data Scientist,Noida,296077,734531,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-03-26
+1324,IBM,Data Analyst,Gurugram,402539,806049,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-04-12
+1325,Flipkart,Business Analyst,Mumbai,1358538,1767658,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-02
+1326,PwC,Business Analyst,Hyderabad,566974,750452,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-01-12
+1327,HCL,BI Analyst,Pune,319299,612989,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-16
+1328,IBM,Data Analyst,Kolkata,827059,1296019,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-03-27
+1329,Amazon,Data Scientist,Bengaluru,898652,1115515,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-07
+1330,Wipro,Business Analyst,Bengaluru,855447,1034216,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-03-05
+1331,KPMG,Data Analyst,Noida,1425572,1636041,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-22
+1332,Deloitte,Data Analyst,Hyderabad,293605,529007,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-02-22
+1333,Accenture,BI Analyst,Noida,1344713,1559722,5+ Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-04-30
+1334,KPMG,Data Scientist,Noida,310244,608535,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-05-09
+1335,Tech Mahindra,Business Analyst,Bengaluru,574746,997051,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-20
+1336,Tech Mahindra,Data Analyst,Delhi,1397092,1519866,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-16
+1337,Wipro,Data Scientist,Noida,471972,720485,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-21
+1338,TCS,BI Analyst,Pune,907176,1197109,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-02-16
+1339,Amazon,Business Analyst,Delhi,1346850,1640948,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-02
+1340,Tech Mahindra,Data Analyst,Pune,1483320,1668147,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-01-26
+1341,TCS,Data Analyst,Hyderabad,1457350,1785613,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-03-30
+1342,IBM,BI Analyst,Gurugram,986543,1399790,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-24
+1343,HCL,Reporting Analyst,Gurugram,611268,800125,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-03-05
+1344,HCL,BI Analyst,Mumbai,1406286,1813560,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-06-02
+1345,IBM,Reporting Analyst,Mumbai,872484,1091128,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-02-09
+1346,Deloitte,Data Analyst,Gurugram,889120,1050466,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-19
+1347,Capgemini,BI Analyst,Noida,376345,537303,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-28
+1348,Deloitte,Reporting Analyst,Kolkata,865079,1115701,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-15
+1349,Accenture,Reporting Analyst,Chennai,645600,1103744,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-15
+1350,Accenture,Business Analyst,Mumbai,477967,640817,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2025-12-18
+1351,Capgemini,BI Analyst,Chennai,1347938,1715919,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-10
+1352,Deloitte,Data Scientist,Delhi,569851,732958,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-08
+1353,Infosys,Data Scientist,Mumbai,849060,1236665,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-03-29
+1354,Amazon,Data Scientist,Mumbai,1373303,1709614,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-03
+1355,Tech Mahindra,BI Analyst,Pune,643604,822010,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-04-21
+1356,Cognizant,Data Scientist,Gurugram,354438,506329,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-05-21
+1357,Cognizant,Data Scientist,Mumbai,890214,1000613,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-03-08
+1358,Capgemini,Data Scientist,Gurugram,1493075,1827395,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-30
+1359,PwC,Reporting Analyst,Delhi,270738,455672,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-03-17
+1360,HCL,Data Scientist,Gurugram,1408524,1596246,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-05-04
+1361,Amazon,Data Analyst,Bengaluru,374042,761579,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-02-24
+1362,Infosys,BI Analyst,Chennai,514853,1001564,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-27
+1363,PwC,Data Scientist,Mumbai,1422471,1805892,5+ Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-12
+1364,Deloitte,Reporting Analyst,Chennai,926262,1309203,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-02-12
+1365,TCS,Reporting Analyst,Hyderabad,875173,1221167,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-11
+1366,HCL,Data Analyst,Gurugram,849432,1165300,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-24
+1367,Cognizant,Data Analyst,Delhi,585426,1006927,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-03-28
+1368,Infosys,Business Analyst,Hyderabad,828929,1262844,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-10
+1369,Wipro,Data Analyst,Gurugram,298742,452362,Fresher,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-04
+1370,Accenture,Data Scientist,Delhi,930651,1225370,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-05-28
+1371,Deloitte,BI Analyst,Hyderabad,515556,815612,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-04-03
+1372,Deloitte,Business Analyst,Noida,1478636,1742271,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-26
+1373,Cognizant,BI Analyst,Chennai,544483,671791,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-05-08
+1374,HCL,Data Scientist,Bengaluru,1363724,1468405,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2025-12-11
+1375,Flipkart,Data Analyst,Mumbai,265669,552062,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-08
+1376,Deloitte,Data Scientist,Noida,455597,916962,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-02
+1377,KPMG,BI Analyst,Pune,592506,874782,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-06
+1378,Cognizant,Data Scientist,Gurugram,919034,1019411,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-02-28
+1379,KPMG,Data Analyst,Gurugram,1349773,1724536,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-15
+1380,Infosys,Data Analyst,Gurugram,261475,429514,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-04-15
+1381,EY,BI Analyst,Noida,812867,1104942,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-18
+1382,Flipkart,Data Analyst,Mumbai,1396749,1868172,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-29
+1383,Accenture,Reporting Analyst,Bengaluru,440099,661218,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-18
+1384,KPMG,Data Analyst,Mumbai,1484169,1932947,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-04-24
+1385,Deloitte,Reporting Analyst,Noida,882615,1271016,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-20
+1386,IBM,Data Scientist,Mumbai,1417309,1725498,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-28
+1387,Cognizant,Business Analyst,Pune,805688,1267299,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-26
+1388,Wipro,Data Scientist,Mumbai,511078,745423,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-01-10
+1389,Tech Mahindra,Reporting Analyst,Bengaluru,809796,1292940,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-16
+1390,IBM,Data Analyst,Pune,416169,847620,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-03-19
+1391,Capgemini,Reporting Analyst,Pune,463243,916421,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-11
+1392,Wipro,Business Analyst,Mumbai,374742,774341,Fresher,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-16
+1393,Wipro,Business Analyst,Noida,577889,885149,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-16
+1394,PwC,Reporting Analyst,Bengaluru,426094,742930,Fresher,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-08
+1395,Wipro,Data Scientist,Noida,565464,688992,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-12
+1396,IBM,Business Analyst,Chennai,339986,803734,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-10
+1397,Deloitte,Data Scientist,Gurugram,1463326,1946016,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2025-12-09
+1398,Cognizant,Business Analyst,Kolkata,852611,1317791,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-23
+1399,Capgemini,Data Analyst,Kolkata,970239,1272888,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-26
+1400,Infosys,Business Analyst,Pune,1446980,1920519,5+ Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-04-03
+1401,PwC,Data Scientist,Mumbai,861919,1224719,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-27
+1402,Capgemini,BI Analyst,Hyderabad,441336,741722,Fresher,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-31
+1403,Cognizant,Reporting Analyst,Mumbai,1442143,1611229,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-01
+1404,IBM,Business Analyst,Hyderabad,817777,1209983,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-05-06
+1405,Amazon,Data Scientist,Noida,839834,1038365,2-5 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-04-19
+1406,EY,Business Analyst,Pune,344178,485846,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-02
+1407,Wipro,Business Analyst,Pune,458448,772666,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-20
+1408,Wipro,BI Analyst,Noida,919942,1149327,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-26
+1409,Flipkart,BI Analyst,Kolkata,585974,967972,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-05-26
+1410,IBM,Data Scientist,Chennai,1343643,1665134,5+ Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-05-23
+1411,Wipro,Reporting Analyst,Gurugram,553040,869864,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-30
+1412,Cognizant,Data Scientist,Hyderabad,273905,433760,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-25
+1413,Deloitte,BI Analyst,Kolkata,537868,934348,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-25
+1414,KPMG,BI Analyst,Chennai,480816,649797,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-28
+1415,IBM,BI Analyst,Pune,604366,1050118,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-21
+1416,EY,Reporting Analyst,Pune,298454,476182,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-08
+1417,Capgemini,Data Analyst,Kolkata,359302,552755,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-25
+1418,HCL,Data Scientist,Mumbai,899336,1034812,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-05-20
+1419,Amazon,Reporting Analyst,Pune,610446,740951,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2025-12-26
+1420,EY,Data Scientist,Chennai,834003,1256067,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-23
+1421,Infosys,Data Analyst,Noida,443322,652023,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-20
+1422,TCS,Business Analyst,Chennai,817782,1079143,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-16
+1423,EY,Reporting Analyst,Kolkata,500860,774144,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-03
+1424,IBM,Reporting Analyst,Mumbai,1408515,1897843,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-21
+1425,IBM,Data Scientist,Bengaluru,523520,639863,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-27
+1426,Tech Mahindra,Data Scientist,Mumbai,321171,638157,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-06
+1427,Infosys,Data Scientist,Kolkata,474275,806940,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-02-02
+1428,HCL,Data Scientist,Hyderabad,385304,840098,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-05-27
+1429,Tech Mahindra,Reporting Analyst,Bengaluru,922388,1046578,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2025-12-19
+1430,Accenture,Data Scientist,Chennai,915635,1367497,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-28
+1431,Accenture,Reporting Analyst,Mumbai,871054,1045270,2-5 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-10
+1432,TCS,Business Analyst,Kolkata,1477077,1603530,5+ Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-23
+1433,EY,Data Scientist,Chennai,851943,1325707,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-05-16
+1434,PwC,BI Analyst,Noida,508666,684017,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-04
+1435,Infosys,BI Analyst,Bengaluru,925475,1267298,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-08
+1436,Deloitte,Data Analyst,Chennai,1405071,1814681,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-29
+1437,Capgemini,Business Analyst,Delhi,1448691,1728102,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-04-06
+1438,EY,Reporting Analyst,Noida,945512,1096710,2-5 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-03-19
+1439,PwC,Data Analyst,Bengaluru,486416,890905,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-29
+1440,Accenture,Business Analyst,Mumbai,949494,1405778,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-09
+1441,Amazon,Business Analyst,Chennai,346789,734562,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2025-12-07
+1442,EY,BI Analyst,Mumbai,1406439,1706488,5+ Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-04-12
+1443,Tech Mahindra,Data Scientist,Delhi,525620,976927,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-06-03
+1444,PwC,BI Analyst,Hyderabad,285971,722691,Fresher,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-09
+1445,Amazon,Data Scientist,Pune,561351,978321,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-01-29
+1446,TCS,Data Analyst,Noida,829665,1233892,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-05-16
+1447,Deloitte,Reporting Analyst,Bengaluru,573850,1004498,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-16
+1448,EY,Data Analyst,Mumbai,372911,710955,Fresher,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-01-10
+1449,KPMG,Reporting Analyst,Chennai,816100,1246034,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-04-23
+1450,Cognizant,BI Analyst,Bengaluru,582538,722835,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-03
+1451,KPMG,Business Analyst,Noida,845979,1082950,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-02-01
+1452,EY,Business Analyst,Noida,1400444,1625196,5+ Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-24
+1453,HCL,Data Analyst,Kolkata,571638,880695,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-04
+1454,Wipro,Reporting Analyst,Delhi,325705,661016,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-03-17
+1455,EY,Data Scientist,Mumbai,870015,1021540,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-01-07
+1456,Wipro,Data Scientist,Gurugram,426370,530813,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-02-20
+1457,Accenture,Data Scientist,Chennai,458923,571348,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-05-22
+1458,Tech Mahindra,Reporting Analyst,Hyderabad,1472069,1911758,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-05-08
+1459,IBM,Data Scientist,Delhi,867459,1052375,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-21
+1460,Infosys,BI Analyst,Pune,1346777,1785196,5+ Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-04-30
+1461,Infosys,Data Analyst,Chennai,1304919,1665857,5+ Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2025-12-24
+1462,Wipro,Data Scientist,Delhi,385104,856093,Fresher,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-14
+1463,Tech Mahindra,BI Analyst,Bengaluru,887409,1344887,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-22
+1464,Tech Mahindra,BI Analyst,Chennai,496299,887003,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-18
+1465,Infosys,BI Analyst,Pune,459358,660594,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-01-05
+1466,Flipkart,Reporting Analyst,Noida,259710,537593,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-26
+1467,Accenture,Data Analyst,Kolkata,578160,1020956,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-29
+1468,Wipro,Data Analyst,Chennai,369586,790044,Fresher,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-20
+1469,Infosys,Business Analyst,Delhi,993443,1449118,2-5 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-06
+1470,Infosys,Data Analyst,Chennai,648587,966247,0-2 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-03-03
+1471,Infosys,Reporting Analyst,Delhi,454097,809408,0-2 Years,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-06-04
+1472,KPMG,BI Analyst,Hyderabad,487509,922961,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-10
+1473,EY,Data Analyst,Chennai,909782,1012178,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-04-17
+1474,Tech Mahindra,Reporting Analyst,Gurugram,571691,1000138,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-03-27
+1475,Flipkart,Business Analyst,Hyderabad,264163,702255,Fresher,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-13
+1476,TCS,Reporting Analyst,Hyderabad,457619,811930,0-2 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-05-18
+1477,Accenture,Data Scientist,Pune,335493,554916,Fresher,Full-Time,Onsite,B.Tech/BCA/BSc/MCA,2026-02-20
+1478,TCS,BI Analyst,Hyderabad,609759,948305,0-2 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-02
+1479,Capgemini,Business Analyst,Kolkata,323558,495124,Fresher,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-02-08
+1480,EY,Business Analyst,Gurugram,472668,788515,0-2 Years,Contract,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-11
+1481,Amazon,Reporting Analyst,Pune,600392,703054,0-2 Years,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-05-26
+1482,Tech Mahindra,Data Analyst,Noida,1363048,1506611,5+ Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2025-12-10
+1483,TCS,BI Analyst,Chennai,634367,975163,0-2 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-01-07
+1484,Wipro,Data Scientist,Noida,414444,551510,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-03-12
+1485,EY,Business Analyst,Bengaluru,992875,1121612,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-03-04
+1486,EY,Data Analyst,Mumbai,845945,1285774,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-05-19
+1487,PwC,BI Analyst,Pune,534007,818929,0-2 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2025-12-13
+1488,Deloitte,Reporting Analyst,Bengaluru,1486076,1864947,5+ Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2026-03-23
+1489,Amazon,Business Analyst,Chennai,278669,465053,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2025-12-09
+1490,Cognizant,BI Analyst,Gurugram,574231,856001,0-2 Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2025-12-22
+1491,Tech Mahindra,Business Analyst,Gurugram,907922,1311329,2-5 Years,Internship,Remote,B.Tech/BCA/BSc/MCA,2025-12-22
+1492,Cognizant,Reporting Analyst,Hyderabad,845019,1081337,2-5 Years,Full-Time,Hybrid,B.Tech/BCA/BSc/MCA,2026-03-02
+1493,EY,Business Analyst,Gurugram,847783,1039721,2-5 Years,Contract,Remote,B.Tech/BCA/BSc/MCA,2025-12-17
+1494,EY,Business Analyst,Noida,896907,1093636,2-5 Years,Full-Time,Remote,B.Tech/BCA/BSc/MCA,2026-05-28
+1495,Cognizant,Data Analyst,Kolkata,1430919,1607142,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-04-27
+1496,PwC,Data Scientist,Noida,997698,1398496,2-5 Years,Contract,Onsite,B.Tech/BCA/BSc/MCA,2026-01-12
+1497,Infosys,Data Scientist,Kolkata,1461879,1677413,5+ Years,Internship,Hybrid,B.Tech/BCA/BSc/MCA,2026-05-13
+1498,IBM,Data Scientist,Pune,271912,654195,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2025-12-16
+1499,Capgemini,Reporting Analyst,Gurugram,424788,714089,Fresher,Internship,Onsite,B.Tech/BCA/BSc/MCA,2026-02-16
+1500,Cognizant,BI Analyst,Gurugram,306543,788147,Fresher,Internship,Remote,B.Tech/BCA/BSc/MCA,2026-02-19

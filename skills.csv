@@ -1,0 +1,2747 @@
+job_id,skill_name,skill_category
+1001,Communication,Soft Skill
+1001,Pandas,Technical
+1001,SQL,Technical
+1001,Spark,Technical
+1002,Power BI,Technical
+1002,NumPy,Technical
+1002,Communication,Soft Skill
+1002,Tableau,Technical
+1002,SQL,Technical
+1002,Pandas,Technical
+1002,Python,Technical
+1003,Python,Technical
+1003,Statistics,Technical
+1003,ETL,Technical
+1003,Tableau,Technical
+1003,SQL,Technical
+1003,Communication,Soft Skill
+1003,Power BI,Technical
+1004,Spark,Technical
+1004,Python,Technical
+1004,SQL,Technical
+1004,Power BI,Technical
+1004,Tableau,Technical
+1005,Statistics,Technical
+1005,Power BI,Technical
+1005,Tableau,Technical
+1005,Python,Technical
+1005,Excel,Technical
+1005,Communication,Soft Skill
+1006,ETL,Technical
+1006,Statistics,Technical
+1006,SQL,Technical
+1006,Power BI,Technical
+1006,Communication,Soft Skill
+1007,ETL,Technical
+1007,NumPy,Technical
+1007,Pandas,Technical
+1007,Spark,Technical
+1007,Excel,Technical
+1008,Power BI,Technical
+1008,Excel,Technical
+1008,Machine Learning,Technical
+1008,NumPy,Technical
+1008,Python,Technical
+1008,Pandas,Technical
+1009,Communication,Soft Skill
+1009,NumPy,Technical
+1009,Machine Learning,Technical
+1009,Tableau,Technical
+1009,SQL,Technical
+1009,Statistics,Technical
+1009,Pandas,Technical
+1010,Spark,Technical
+1010,Tableau,Technical
+1010,Machine Learning,Technical
+1010,Excel,Technical
+1011,Communication,Soft Skill
+1011,Statistics,Technical
+1011,NumPy,Technical
+1011,SQL,Technical
+1012,Python,Technical
+1012,Machine Learning,Technical
+1012,Excel,Technical
+1012,Communication,Soft Skill
+1012,NumPy,Technical
+1012,Tableau,Technical
+1012,Spark,Technical
+1013,Pandas,Technical
+1013,ETL,Technical
+1013,Statistics,Technical
+1013,NumPy,Technical
+1013,Machine Learning,Technical
+1013,SQL,Technical
+1014,SQL,Technical
+1014,Python,Technical
+1014,Spark,Technical
+1014,Power BI,Technical
+1014,ETL,Technical
+1015,Machine Learning,Technical
+1015,Excel,Technical
+1015,Communication,Soft Skill
+1015,NumPy,Technical
+1015,Power BI,Technical
+1016,Pandas,Technical
+1016,NumPy,Technical
+1016,SQL,Technical
+1016,Python,Technical
+1016,Communication,Soft Skill
+1016,Power BI,Technical
+1016,Statistics,Technical
+1017,Tableau,Technical
+1017,NumPy,Technical
+1017,Power BI,Technical
+1017,Python,Technical
+1017,ETL,Technical
+1018,Pandas,Technical
+1018,NumPy,Technical
+1018,ETL,Technical
+1018,Power BI,Technical
+1018,Spark,Technical
+1019,Spark,Technical
+1019,Machine Learning,Technical
+1019,NumPy,Technical
+1019,Excel,Technical
+1019,Power BI,Technical
+1019,ETL,Technical
+1019,Python,Technical
+1020,Machine Learning,Technical
+1020,Spark,Technical
+1020,Excel,Technical
+1020,SQL,Technical
+1020,Python,Technical
+1020,Pandas,Technical
+1020,NumPy,Technical
+1021,Communication,Soft Skill
+1021,Python,Technical
+1021,Pandas,Technical
+1021,Machine Learning,Technical
+1022,NumPy,Technical
+1022,Statistics,Technical
+1022,Python,Technical
+1022,SQL,Technical
+1022,Spark,Technical
+1022,Tableau,Technical
+1023,Statistics,Technical
+1023,Tableau,Technical
+1023,Excel,Technical
+1023,NumPy,Technical
+1023,ETL,Technical
+1024,Spark,Technical
+1024,Machine Learning,Technical
+1024,Excel,Technical
+1024,Tableau,Technical
+1025,Tableau,Technical
+1025,SQL,Technical
+1025,Python,Technical
+1025,Pandas,Technical
+1025,Spark,Technical
+1025,ETL,Technical
+1025,Machine Learning,Technical
+1026,Python,Technical
+1026,Spark,Technical
+1026,Excel,Technical
+1026,Machine Learning,Technical
+1027,Statistics,Technical
+1027,Power BI,Technical
+1027,ETL,Technical
+1027,Python,Technical
+1028,Spark,Technical
+1028,Statistics,Technical
+1028,Pandas,Technical
+1028,Power BI,Technical
+1028,Tableau,Technical
+1029,Power BI,Technical
+1029,Spark,Technical
+1029,SQL,Technical
+1029,ETL,Technical
+1029,Pandas,Technical
+1029,Excel,Technical
+1030,SQL,Technical
+1030,Python,Technical
+1030,Tableau,Technical
+1030,Excel,Technical
+1030,Communication,Soft Skill
+1030,Spark,Technical
+1031,Pandas,Technical
+1031,Communication,Soft Skill
+1031,Power BI,Technical
+1031,Tableau,Technical
+1032,ETL,Technical
+1032,Python,Technical
+1032,Tableau,Technical
+1032,Machine Learning,Technical
+1032,Communication,Soft Skill
+1032,Statistics,Technical
+1033,ETL,Technical
+1033,Excel,Technical
+1033,Communication,Soft Skill
+1033,Tableau,Technical
+1033,Pandas,Technical
+1033,Machine Learning,Technical
+1033,SQL,Technical
+1034,NumPy,Technical
+1034,ETL,Technical
+1034,Power BI,Technical
+1034,Machine Learning,Technical
+1034,Spark,Technical
+1034,Pandas,Technical
+1034,Statistics,Technical
+1035,Power BI,Technical
+1035,Excel,Technical
+1035,SQL,Technical
+1035,Communication,Soft Skill
+1035,Spark,Technical
+1036,NumPy,Technical
+1036,Pandas,Technical
+1036,Power BI,Technical
+1036,Excel,Technical
+1036,SQL,Technical
+1036,ETL,Technical
+1036,Spark,Technical
+1037,Python,Technical
+1037,NumPy,Technical
+1037,Excel,Technical
+1037,ETL,Technical
+1037,Statistics,Technical
+1038,Tableau,Technical
+1038,Power BI,Technical
+1038,Spark,Technical
+1038,Machine Learning,Technical
+1038,NumPy,Technical
+1038,Statistics,Technical
+1038,Python,Technical
+1039,Excel,Technical
+1039,Spark,Technical
+1039,Power BI,Technical
+1039,Pandas,Technical
+1040,SQL,Technical
+1040,Power BI,Technical
+1040,Pandas,Technical
+1040,Communication,Soft Skill
+1040,Spark,Technical
+1040,Machine Learning,Technical
+1040,Tableau,Technical
+1041,NumPy,Technical
+1041,Power BI,Technical
+1041,Tableau,Technical
+1041,Pandas,Technical
+1041,Spark,Technical
+1042,Pandas,Technical
+1042,Communication,Soft Skill
+1042,ETL,Technical
+1042,SQL,Technical
+1043,NumPy,Technical
+1043,Statistics,Technical
+1043,ETL,Technical
+1043,Pandas,Technical
+1043,Tableau,Technical
+1044,Power BI,Technical
+1044,ETL,Technical
+1044,Python,Technical
+1044,SQL,Technical
+1044,Machine Learning,Technical
+1044,Communication,Soft Skill
+1045,NumPy,Technical
+1045,Tableau,Technical
+1045,Statistics,Technical
+1045,Excel,Technical
+1045,Python,Technical
+1046,Pandas,Technical
+1046,Power BI,Technical
+1046,Python,Technical
+1046,ETL,Technical
+1046,Communication,Soft Skill
+1046,Statistics,Technical
+1046,Excel,Technical
+1047,Machine Learning,Technical
+1047,ETL,Technical
+1047,Statistics,Technical
+1047,SQL,Technical
+1048,Excel,Technical
+1048,Machine Learning,Technical
+1048,Tableau,Technical
+1048,ETL,Technical
+1048,NumPy,Technical
+1048,Power BI,Technical
+1048,Pandas,Technical
+1049,Communication,Soft Skill
+1049,Spark,Technical
+1049,Pandas,Technical
+1049,Statistics,Technical
+1049,SQL,Technical
+1049,Power BI,Technical
+1049,Excel,Technical
+1050,Machine Learning,Technical
+1050,SQL,Technical
+1050,Spark,Technical
+1050,Power BI,Technical
+1050,Python,Technical
+1050,NumPy,Technical
+1051,SQL,Technical
+1051,Python,Technical
+1051,Tableau,Technical
+1051,Power BI,Technical
+1051,Pandas,Technical
+1051,Statistics,Technical
+1051,ETL,Technical
+1052,Statistics,Technical
+1052,NumPy,Technical
+1052,Tableau,Technical
+1052,Communication,Soft Skill
+1052,Machine Learning,Technical
+1052,Python,Technical
+1053,Spark,Technical
+1053,NumPy,Technical
+1053,Tableau,Technical
+1053,Machine Learning,Technical
+1053,Communication,Soft Skill
+1054,Tableau,Technical
+1054,SQL,Technical
+1054,ETL,Technical
+1054,Machine Learning,Technical
+1054,Spark,Technical
+1055,Statistics,Technical
+1055,Excel,Technical
+1055,SQL,Technical
+1055,Tableau,Technical
+1055,NumPy,Technical
+1055,Communication,Soft Skill
+1055,Pandas,Technical
+1056,Python,Technical
+1056,Machine Learning,Technical
+1056,Pandas,Technical
+1056,Power BI,Technical
+1056,Communication,Soft Skill
+1057,Power BI,Technical
+1057,ETL,Technical
+1057,Spark,Technical
+1057,Tableau,Technical
+1058,NumPy,Technical
+1058,Communication,Soft Skill
+1058,Spark,Technical
+1058,Tableau,Technical
+1058,SQL,Technical
+1058,Python,Technical
+1058,Excel,Technical
+1059,Pandas,Technical
+1059,Python,Technical
+1059,Machine Learning,Technical
+1059,Power BI,Technical
+1059,Excel,Technical
+1060,NumPy,Technical
+1060,Python,Technical
+1060,Spark,Technical
+1060,Tableau,Technical
+1060,Pandas,Technical
+1060,Excel,Technical
+1061,SQL,Technical
+1061,Python,Technical
+1061,Power BI,Technical
+1061,Spark,Technical
+1061,Tableau,Technical
+1061,NumPy,Technical
+1062,Python,Technical
+1062,NumPy,Technical
+1062,Statistics,Technical
+1062,Pandas,Technical
+1062,Communication,Soft Skill
+1062,Excel,Technical
+1062,ETL,Technical
+1063,NumPy,Technical
+1063,Python,Technical
+1063,Statistics,Technical
+1063,Tableau,Technical
+1064,Machine Learning,Technical
+1064,Statistics,Technical
+1064,Communication,Soft Skill
+1064,NumPy,Technical
+1064,Spark,Technical
+1065,Python,Technical
+1065,SQL,Technical
+1065,Communication,Soft Skill
+1065,Power BI,Technical
+1065,Excel,Technical
+1065,NumPy,Technical
+1065,Tableau,Technical
+1066,NumPy,Technical
+1066,Tableau,Technical
+1066,Machine Learning,Technical
+1066,ETL,Technical
+1066,Pandas,Technical
+1067,Python,Technical
+1067,Tableau,Technical
+1067,Pandas,Technical
+1067,Statistics,Technical
+1067,ETL,Technical
+1068,Machine Learning,Technical
+1068,NumPy,Technical
+1068,Statistics,Technical
+1068,Communication,Soft Skill
+1068,Pandas,Technical
+1068,Power BI,Technical
+1068,Excel,Technical
+1069,Pandas,Technical
+1069,ETL,Technical
+1069,Excel,Technical
+1069,NumPy,Technical
+1069,SQL,Technical
+1069,Python,Technical
+1069,Tableau,Technical
+1070,ETL,Technical
+1070,Excel,Technical
+1070,Python,Technical
+1070,NumPy,Technical
+1070,Tableau,Technical
+1070,Spark,Technical
+1070,Machine Learning,Technical
+1071,Machine Learning,Technical
+1071,SQL,Technical
+1071,Communication,Soft Skill
+1071,Python,Technical
+1071,Power BI,Technical
+1071,Statistics,Technical
+1071,Pandas,Technical
+1072,Excel,Technical
+1072,Tableau,Technical
+1072,SQL,Technical
+1072,Communication,Soft Skill
+1072,Statistics,Technical
+1072,Pandas,Technical
+1072,Machine Learning,Technical
+1073,Excel,Technical
+1073,Spark,Technical
+1073,Python,Technical
+1073,Pandas,Technical
+1073,Power BI,Technical
+1074,NumPy,Technical
+1074,Tableau,Technical
+1074,Machine Learning,Technical
+1074,Excel,Technical
+1075,Power BI,Technical
+1075,Pandas,Technical
+1075,NumPy,Technical
+1075,Python,Technical
+1075,Spark,Technical
+1075,Communication,Soft Skill
+1076,Communication,Soft Skill
+1076,NumPy,Technical
+1076,Tableau,Technical
+1076,Power BI,Technical
+1077,ETL,Technical
+1077,Python,Technical
+1077,SQL,Technical
+1077,Tableau,Technical
+1077,NumPy,Technical
+1078,Power BI,Technical
+1078,Excel,Technical
+1078,Machine Learning,Technical
+1078,Statistics,Technical
+1078,Tableau,Technical
+1079,Excel,Technical
+1079,Power BI,Technical
+1079,Pandas,Technical
+1079,Machine Learning,Technical
+1080,Communication,Soft Skill
+1080,Pandas,Technical
+1080,Statistics,Technical
+1080,Python,Technical
+1080,Power BI,Technical
+1080,NumPy,Technical
+1081,Spark,Technical
+1081,Tableau,Technical
+1081,Pandas,Technical
+1081,Python,Technical
+1081,Excel,Technical
+1081,SQL,Technical
+1081,Communication,Soft Skill
+1082,ETL,Technical
+1082,Machine Learning,Technical
+1082,Pandas,Technical
+1082,Excel,Technical
+1082,Communication,Soft Skill
+1082,Statistics,Technical
+1083,Power BI,Technical
+1083,Statistics,Technical
+1083,Python,Technical
+1083,ETL,Technical
+1083,Machine Learning,Technical
+1083,SQL,Technical
+1083,Spark,Technical
+1084,SQL,Technical
+1084,Statistics,Technical
+1084,Power BI,Technical
+1084,Excel,Technical
+1085,Excel,Technical
+1085,Communication,Soft Skill
+1085,SQL,Technical
+1085,Tableau,Technical
+1085,Spark,Technical
+1085,Python,Technical
+1086,Communication,Soft Skill
+1086,Statistics,Technical
+1086,SQL,Technical
+1086,Excel,Technical
+1086,Tableau,Technical
+1087,NumPy,Technical
+1087,Machine Learning,Technical
+1087,Power BI,Technical
+1087,SQL,Technical
+1088,ETL,Technical
+1088,Python,Technical
+1088,NumPy,Technical
+1088,Communication,Soft Skill
+1088,Spark,Technical
+1088,SQL,Technical
+1088,Excel,Technical
+1089,Pandas,Technical
+1089,Communication,Soft Skill
+1089,Machine Learning,Technical
+1089,Tableau,Technical
+1089,NumPy,Technical
+1089,ETL,Technical
+1090,NumPy,Technical
+1090,Power BI,Technical
+1090,Pandas,Technical
+1090,Statistics,Technical
+1090,Spark,Technical
+1090,ETL,Technical
+1090,Communication,Soft Skill
+1091,Python,Technical
+1091,Spark,Technical
+1091,ETL,Technical
+1091,Communication,Soft Skill
+1091,Pandas,Technical
+1091,SQL,Technical
+1091,Statistics,Technical
+1092,Pandas,Technical
+1092,Statistics,Technical
+1092,Spark,Technical
+1092,SQL,Technical
+1093,Power BI,Technical
+1093,Python,Technical
+1093,Statistics,Technical
+1093,Machine Learning,Technical
+1093,Communication,Soft Skill
+1093,SQL,Technical
+1093,Excel,Technical
+1094,Tableau,Technical
+1094,Spark,Technical
+1094,Statistics,Technical
+1094,Communication,Soft Skill
+1094,SQL,Technical
+1095,Pandas,Technical
+1095,Spark,Technical
+1095,NumPy,Technical
+1095,Statistics,Technical
+1095,Excel,Technical
+1096,Tableau,Technical
+1096,NumPy,Technical
+1096,Pandas,Technical
+1096,ETL,Technical
+1097,Python,Technical
+1097,Tableau,Technical
+1097,Communication,Soft Skill
+1097,NumPy,Technical
+1097,ETL,Technical
+1097,SQL,Technical
+1097,Spark,Technical
+1098,Statistics,Technical
+1098,Python,Technical
+1098,SQL,Technical
+1098,NumPy,Technical
+1098,Pandas,Technical
+1098,ETL,Technical
+1099,Spark,Technical
+1099,SQL,Technical
+1099,Pandas,Technical
+1099,ETL,Technical
+1099,NumPy,Technical
+1099,Machine Learning,Technical
+1099,Excel,Technical
+1100,Communication,Soft Skill
+1100,NumPy,Technical
+1100,Statistics,Technical
+1100,Python,Technical
+1100,Pandas,Technical
+1101,Spark,Technical
+1101,Statistics,Technical
+1101,Power BI,Technical
+1101,ETL,Technical
+1101,Excel,Technical
+1101,SQL,Technical
+1102,Python,Technical
+1102,Excel,Technical
+1102,Tableau,Technical
+1102,Power BI,Technical
+1102,ETL,Technical
+1103,ETL,Technical
+1103,Communication,Soft Skill
+1103,Spark,Technical
+1103,Statistics,Technical
+1103,Machine Learning,Technical
+1103,Python,Technical
+1103,Power BI,Technical
+1104,Tableau,Technical
+1104,NumPy,Technical
+1104,ETL,Technical
+1104,SQL,Technical
+1105,NumPy,Technical
+1105,Communication,Soft Skill
+1105,Machine Learning,Technical
+1105,SQL,Technical
+1105,Spark,Technical
+1105,Pandas,Technical
+1105,Tableau,Technical
+1106,Spark,Technical
+1106,Python,Technical
+1106,Machine Learning,Technical
+1106,Excel,Technical
+1106,SQL,Technical
+1106,ETL,Technical
+1107,ETL,Technical
+1107,Communication,Soft Skill
+1107,SQL,Technical
+1107,Statistics,Technical
+1107,Python,Technical
+1107,Excel,Technical
+1108,Python,Technical
+1108,Communication,Soft Skill
+1108,Excel,Technical
+1108,Statistics,Technical
+1108,Tableau,Technical
+1108,Machine Learning,Technical
+1109,ETL,Technical
+1109,Spark,Technical
+1109,Machine Learning,Technical
+1109,Python,Technical
+1109,Pandas,Technical
+1110,Power BI,Technical
+1110,Excel,Technical
+1110,ETL,Technical
+1110,Python,Technical
+1110,Tableau,Technical
+1111,Excel,Technical
+1111,Spark,Technical
+1111,ETL,Technical
+1111,Communication,Soft Skill
+1111,NumPy,Technical
+1111,SQL,Technical
+1111,Power BI,Technical
+1112,Tableau,Technical
+1112,NumPy,Technical
+1112,Power BI,Technical
+1112,Statistics,Technical
+1112,ETL,Technical
+1113,ETL,Technical
+1113,NumPy,Technical
+1113,Statistics,Technical
+1113,Machine Learning,Technical
+1114,Pandas,Technical
+1114,Python,Technical
+1114,Power BI,Technical
+1114,NumPy,Technical
+1114,Statistics,Technical
+1115,Statistics,Technical
+1115,Power BI,Technical
+1115,SQL,Technical
+1115,Spark,Technical
+1116,Spark,Technical
+1116,NumPy,Technical
+1116,ETL,Technical
+1116,SQL,Technical
+1116,Python,Technical
+1117,Tableau,Technical
+1117,Power BI,Technical
+1117,Spark,Technical
+1117,Python,Technical
+1118,ETL,Technical
+1118,Machine Learning,Technical
+1118,Communication,Soft Skill
+1118,Power BI,Technical
+1119,Excel,Technical
+1119,ETL,Technical
+1119,Python,Technical
+1119,Machine Learning,Technical
+1119,Statistics,Technical
+1119,SQL,Technical
+1119,Tableau,Technical
+1120,Tableau,Technical
+1120,SQL,Technical
+1120,Statistics,Technical
+1120,Python,Technical
+1120,Communication,Soft Skill
+1120,Machine Learning,Technical
+1121,ETL,Technical
+1121,NumPy,Technical
+1121,Spark,Technical
+1121,Excel,Technical
+1121,Machine Learning,Technical
+1122,Machine Learning,Technical
+1122,Pandas,Technical
+1122,Spark,Technical
+1122,NumPy,Technical
+1122,Tableau,Technical
+1122,SQL,Technical
+1123,Pandas,Technical
+1123,Spark,Technical
+1123,NumPy,Technical
+1123,ETL,Technical
+1123,Statistics,Technical
+1123,Python,Technical
+1124,Machine Learning,Technical
+1124,Tableau,Technical
+1124,Statistics,Technical
+1124,Python,Technical
+1124,Spark,Technical
+1125,Statistics,Technical
+1125,NumPy,Technical
+1125,SQL,Technical
+1125,Spark,Technical
+1125,Pandas,Technical
+1125,Excel,Technical
+1125,Machine Learning,Technical
+1126,Excel,Technical
+1126,Communication,Soft Skill
+1126,NumPy,Technical
+1126,SQL,Technical
+1127,ETL,Technical
+1127,NumPy,Technical
+1127,Statistics,Technical
+1127,Communication,Soft Skill
+1127,Spark,Technical
+1128,SQL,Technical
+1128,Excel,Technical
+1128,NumPy,Technical
+1128,Machine Learning,Technical
+1129,Spark,Technical
+1129,NumPy,Technical
+1129,Power BI,Technical
+1129,Python,Technical
+1129,Excel,Technical
+1129,Pandas,Technical
+1130,Machine Learning,Technical
+1130,Spark,Technical
+1130,Tableau,Technical
+1130,Communication,Soft Skill
+1131,NumPy,Technical
+1131,SQL,Technical
+1131,Statistics,Technical
+1131,Machine Learning,Technical
+1131,Communication,Soft Skill
+1132,Pandas,Technical
+1132,Communication,Soft Skill
+1132,Python,Technical
+1132,Excel,Technical
+1132,Statistics,Technical
+1132,NumPy,Technical
+1132,SQL,Technical
+1133,Pandas,Technical
+1133,Machine Learning,Technical
+1133,SQL,Technical
+1133,Python,Technical
+1133,Excel,Technical
+1134,Tableau,Technical
+1134,Power BI,Technical
+1134,Machine Learning,Technical
+1134,Spark,Technical
+1135,Excel,Technical
+1135,ETL,Technical
+1135,Communication,Soft Skill
+1135,Statistics,Technical
+1135,SQL,Technical
+1136,Communication,Soft Skill
+1136,ETL,Technical
+1136,SQL,Technical
+1136,NumPy,Technical
+1136,Tableau,Technical
+1136,Statistics,Technical
+1136,Excel,Technical
+1137,Pandas,Technical
+1137,NumPy,Technical
+1137,ETL,Technical
+1137,Power BI,Technical
+1137,Statistics,Technical
+1137,Tableau,Technical
+1137,Python,Technical
+1138,Statistics,Technical
+1138,Power BI,Technical
+1138,NumPy,Technical
+1138,Python,Technical
+1139,Power BI,Technical
+1139,Excel,Technical
+1139,Statistics,Technical
+1139,Communication,Soft Skill
+1139,Spark,Technical
+1139,Pandas,Technical
+1139,Python,Technical
+1140,Power BI,Technical
+1140,Spark,Technical
+1140,Communication,Soft Skill
+1140,Statistics,Technical
+1140,SQL,Technical
+1140,NumPy,Technical
+1140,Excel,Technical
+1141,Spark,Technical
+1141,Statistics,Technical
+1141,Pandas,Technical
+1141,ETL,Technical
+1141,SQL,Technical
+1141,Power BI,Technical
+1142,Machine Learning,Technical
+1142,Tableau,Technical
+1142,Communication,Soft Skill
+1142,Python,Technical
+1142,Excel,Technical
+1142,SQL,Technical
+1142,Power BI,Technical
+1143,Machine Learning,Technical
+1143,SQL,Technical
+1143,ETL,Technical
+1143,Communication,Soft Skill
+1143,Excel,Technical
+1143,Statistics,Technical
+1143,NumPy,Technical
+1144,Excel,Technical
+1144,Pandas,Technical
+1144,Communication,Soft Skill
+1144,Tableau,Technical
+1144,Statistics,Technical
+1144,Machine Learning,Technical
+1145,Statistics,Technical
+1145,ETL,Technical
+1145,Python,Technical
+1145,Pandas,Technical
+1145,Tableau,Technical
+1145,Machine Learning,Technical
+1146,Excel,Technical
+1146,Machine Learning,Technical
+1146,Communication,Soft Skill
+1146,Pandas,Technical
+1146,Spark,Technical
+1146,ETL,Technical
+1146,Statistics,Technical
+1147,Spark,Technical
+1147,Power BI,Technical
+1147,Pandas,Technical
+1147,Machine Learning,Technical
+1147,NumPy,Technical
+1147,Communication,Soft Skill
+1147,Statistics,Technical
+1148,Statistics,Technical
+1148,Excel,Technical
+1148,NumPy,Technical
+1148,Machine Learning,Technical
+1148,Spark,Technical
+1148,Tableau,Technical
+1148,ETL,Technical
+1149,Tableau,Technical
+1149,Power BI,Technical
+1149,NumPy,Technical
+1149,Statistics,Technical
+1149,Communication,Soft Skill
+1149,Excel,Technical
+1150,Excel,Technical
+1150,Tableau,Technical
+1150,SQL,Technical
+1150,ETL,Technical
+1150,Python,Technical
+1150,Spark,Technical
+1151,Excel,Technical
+1151,Python,Technical
+1151,Communication,Soft Skill
+1151,Power BI,Technical
+1151,Machine Learning,Technical
+1151,SQL,Technical
+1152,ETL,Technical
+1152,Excel,Technical
+1152,SQL,Technical
+1152,Machine Learning,Technical
+1153,ETL,Technical
+1153,SQL,Technical
+1153,Python,Technical
+1153,Power BI,Technical
+1153,Spark,Technical
+1153,Communication,Soft Skill
+1154,Tableau,Technical
+1154,Communication,Soft Skill
+1154,ETL,Technical
+1154,Python,Technical
+1155,Tableau,Technical
+1155,Power BI,Technical
+1155,Python,Technical
+1155,Statistics,Technical
+1155,Excel,Technical
+1155,Machine Learning,Technical
+1155,ETL,Technical
+1156,Excel,Technical
+1156,Communication,Soft Skill
+1156,Pandas,Technical
+1156,ETL,Technical
+1156,Statistics,Technical
+1157,Pandas,Technical
+1157,Power BI,Technical
+1157,NumPy,Technical
+1157,Tableau,Technical
+1157,Statistics,Technical
+1157,Excel,Technical
+1158,NumPy,Technical
+1158,Tableau,Technical
+1158,Excel,Technical
+1158,Pandas,Technical
+1159,Excel,Technical
+1159,NumPy,Technical
+1159,Spark,Technical
+1159,ETL,Technical
+1159,Statistics,Technical
+1160,Machine Learning,Technical
+1160,Statistics,Technical
+1160,Python,Technical
+1160,Communication,Soft Skill
+1160,SQL,Technical
+1160,Pandas,Technical
+1160,Tableau,Technical
+1161,Spark,Technical
+1161,Communication,Soft Skill
+1161,NumPy,Technical
+1161,Python,Technical
+1161,ETL,Technical
+1162,ETL,Technical
+1162,Tableau,Technical
+1162,SQL,Technical
+1162,Pandas,Technical
+1162,Spark,Technical
+1162,Machine Learning,Technical
+1162,Communication,Soft Skill
+1163,Python,Technical
+1163,NumPy,Technical
+1163,SQL,Technical
+1163,Tableau,Technical
+1164,ETL,Technical
+1164,Spark,Technical
+1164,Machine Learning,Technical
+1164,Excel,Technical
+1165,SQL,Technical
+1165,Tableau,Technical
+1165,NumPy,Technical
+1165,Machine Learning,Technical
+1166,Spark,Technical
+1166,Python,Technical
+1166,SQL,Technical
+1166,Pandas,Technical
+1166,Communication,Soft Skill
+1167,Power BI,Technical
+1167,SQL,Technical
+1167,Pandas,Technical
+1167,NumPy,Technical
+1168,Communication,Soft Skill
+1168,Spark,Technical
+1168,Statistics,Technical
+1168,Power BI,Technical
+1168,Tableau,Technical
+1168,Python,Technical
+1169,ETL,Technical
+1169,Spark,Technical
+1169,Pandas,Technical
+1169,Machine Learning,Technical
+1169,NumPy,Technical
+1170,Excel,Technical
+1170,Machine Learning,Technical
+1170,NumPy,Technical
+1170,Power BI,Technical
+1170,ETL,Technical
+1170,Spark,Technical
+1170,Statistics,Technical
+1171,Tableau,Technical
+1171,Power BI,Technical
+1171,Statistics,Technical
+1171,Python,Technical
+1171,NumPy,Technical
+1172,Python,Technical
+1172,Power BI,Technical
+1172,Communication,Soft Skill
+1172,Machine Learning,Technical
+1173,Power BI,Technical
+1173,Communication,Soft Skill
+1173,Spark,Technical
+1173,Pandas,Technical
+1173,ETL,Technical
+1173,Tableau,Technical
+1173,Excel,Technical
+1174,Machine Learning,Technical
+1174,NumPy,Technical
+1174,ETL,Technical
+1174,Python,Technical
+1174,Communication,Soft Skill
+1174,Pandas,Technical
+1175,SQL,Technical
+1175,Tableau,Technical
+1175,Machine Learning,Technical
+1175,Pandas,Technical
+1175,ETL,Technical
+1176,Tableau,Technical
+1176,NumPy,Technical
+1176,ETL,Technical
+1176,Communication,Soft Skill
+1176,Excel,Technical
+1176,Statistics,Technical
+1177,Machine Learning,Technical
+1177,SQL,Technical
+1177,Python,Technical
+1177,ETL,Technical
+1178,Power BI,Technical
+1178,Machine Learning,Technical
+1178,NumPy,Technical
+1178,Statistics,Technical
+1179,SQL,Technical
+1179,Machine Learning,Technical
+1179,Tableau,Technical
+1179,ETL,Technical
+1180,Power BI,Technical
+1180,Communication,Soft Skill
+1180,Machine Learning,Technical
+1180,Tableau,Technical
+1180,Statistics,Technical
+1181,Tableau,Technical
+1181,ETL,Technical
+1181,Python,Technical
+1181,SQL,Technical
+1181,Communication,Soft Skill
+1182,NumPy,Technical
+1182,Pandas,Technical
+1182,Statistics,Technical
+1182,Python,Technical
+1183,Python,Technical
+1183,ETL,Technical
+1183,Tableau,Technical
+1183,Machine Learning,Technical
+1184,Tableau,Technical
+1184,Excel,Technical
+1184,Communication,Soft Skill
+1184,Power BI,Technical
+1185,Machine Learning,Technical
+1185,Statistics,Technical
+1185,SQL,Technical
+1185,Python,Technical
+1186,ETL,Technical
+1186,Tableau,Technical
+1186,NumPy,Technical
+1186,Communication,Soft Skill
+1187,Python,Technical
+1187,Communication,Soft Skill
+1187,Tableau,Technical
+1187,Power BI,Technical
+1187,Spark,Technical
+1187,SQL,Technical
+1187,Excel,Technical
+1188,NumPy,Technical
+1188,Statistics,Technical
+1188,Tableau,Technical
+1188,Python,Technical
+1188,Excel,Technical
+1188,SQL,Technical
+1189,Communication,Soft Skill
+1189,Spark,Technical
+1189,Statistics,Technical
+1189,Pandas,Technical
+1190,ETL,Technical
+1190,Pandas,Technical
+1190,Excel,Technical
+1190,Communication,Soft Skill
+1190,Tableau,Technical
+1191,NumPy,Technical
+1191,Python,Technical
+1191,Statistics,Technical
+1191,Tableau,Technical
+1191,Power BI,Technical
+1191,Communication,Soft Skill
+1192,Communication,Soft Skill
+1192,Pandas,Technical
+1192,Statistics,Technical
+1192,NumPy,Technical
+1192,Spark,Technical
+1192,Power BI,Technical
+1193,Excel,Technical
+1193,Pandas,Technical
+1193,Statistics,Technical
+1193,Tableau,Technical
+1193,NumPy,Technical
+1193,Machine Learning,Technical
+1194,Communication,Soft Skill
+1194,Machine Learning,Technical
+1194,Excel,Technical
+1194,ETL,Technical
+1194,SQL,Technical
+1195,Excel,Technical
+1195,ETL,Technical
+1195,Tableau,Technical
+1195,Power BI,Technical
+1195,Communication,Soft Skill
+1195,Statistics,Technical
+1195,Python,Technical
+1196,Machine Learning,Technical
+1196,SQL,Technical
+1196,Statistics,Technical
+1196,Spark,Technical
+1196,Python,Technical
+1196,ETL,Technical
+1196,NumPy,Technical
+1197,Pandas,Technical
+1197,Python,Technical
+1197,SQL,Technical
+1197,ETL,Technical
+1197,Tableau,Technical
+1197,Machine Learning,Technical
+1198,Statistics,Technical
+1198,SQL,Technical
+1198,NumPy,Technical
+1198,Python,Technical
+1198,Tableau,Technical
+1199,Statistics,Technical
+1199,NumPy,Technical
+1199,Python,Technical
+1199,ETL,Technical
+1199,Machine Learning,Technical
+1199,Excel,Technical
+1199,SQL,Technical
+1200,Machine Learning,Technical
+1200,Excel,Technical
+1200,Spark,Technical
+1200,ETL,Technical
+1200,Statistics,Technical
+1201,Pandas,Technical
+1201,SQL,Technical
+1201,Communication,Soft Skill
+1201,Power BI,Technical
+1201,NumPy,Technical
+1201,Tableau,Technical
+1201,Machine Learning,Technical
+1202,Machine Learning,Technical
+1202,Excel,Technical
+1202,Statistics,Technical
+1202,Communication,Soft Skill
+1203,Communication,Soft Skill
+1203,Pandas,Technical
+1203,Spark,Technical
+1203,Python,Technical
+1203,Statistics,Technical
+1203,Excel,Technical
+1203,Power BI,Technical
+1204,Python,Technical
+1204,Excel,Technical
+1204,Statistics,Technical
+1204,ETL,Technical
+1204,Pandas,Technical
+1204,Power BI,Technical
+1205,Machine Learning,Technical
+1205,Excel,Technical
+1205,NumPy,Technical
+1205,Tableau,Technical
+1205,ETL,Technical
+1206,Machine Learning,Technical
+1206,Spark,Technical
+1206,NumPy,Technical
+1206,Pandas,Technical
+1206,Communication,Soft Skill
+1206,Power BI,Technical
+1206,Statistics,Technical
+1207,Tableau,Technical
+1207,Power BI,Technical
+1207,Machine Learning,Technical
+1207,Spark,Technical
+1208,Spark,Technical
+1208,NumPy,Technical
+1208,Machine Learning,Technical
+1208,Power BI,Technical
+1209,Python,Technical
+1209,Power BI,Technical
+1209,ETL,Technical
+1209,Statistics,Technical
+1209,Pandas,Technical
+1209,Spark,Technical
+1209,Tableau,Technical
+1210,Statistics,Technical
+1210,Tableau,Technical
+1210,ETL,Technical
+1210,Communication,Soft Skill
+1210,Python,Technical
+1211,Spark,Technical
+1211,Statistics,Technical
+1211,Power BI,Technical
+1211,Pandas,Technical
+1211,NumPy,Technical
+1212,Machine Learning,Technical
+1212,Tableau,Technical
+1212,Statistics,Technical
+1212,NumPy,Technical
+1212,Spark,Technical
+1212,Excel,Technical
+1212,ETL,Technical
+1213,NumPy,Technical
+1213,Tableau,Technical
+1213,Statistics,Technical
+1213,ETL,Technical
+1213,Communication,Soft Skill
+1214,SQL,Technical
+1214,Python,Technical
+1214,Excel,Technical
+1214,NumPy,Technical
+1214,Machine Learning,Technical
+1214,Spark,Technical
+1214,Power BI,Technical
+1215,Statistics,Technical
+1215,ETL,Technical
+1215,Excel,Technical
+1215,SQL,Technical
+1216,NumPy,Technical
+1216,Python,Technical
+1216,Excel,Technical
+1216,Power BI,Technical
+1216,Spark,Technical
+1217,Pandas,Technical
+1217,Python,Technical
+1217,ETL,Technical
+1217,Communication,Soft Skill
+1217,Statistics,Technical
+1218,Machine Learning,Technical
+1218,Communication,Soft Skill
+1218,SQL,Technical
+1218,Excel,Technical
+1219,Python,Technical
+1219,Excel,Technical
+1219,Spark,Technical
+1219,Pandas,Technical
+1220,Spark,Technical
+1220,SQL,Technical
+1220,Tableau,Technical
+1220,Power BI,Technical
+1220,Machine Learning,Technical
+1220,Statistics,Technical
+1221,Machine Learning,Technical
+1221,SQL,Technical
+1221,Statistics,Technical
+1221,Communication,Soft Skill
+1222,Communication,Soft Skill
+1222,Python,Technical
+1222,SQL,Technical
+1222,Tableau,Technical
+1223,Pandas,Technical
+1223,Spark,Technical
+1223,Python,Technical
+1223,Machine Learning,Technical
+1223,Excel,Technical
+1223,NumPy,Technical
+1223,SQL,Technical
+1224,Tableau,Technical
+1224,Pandas,Technical
+1224,Power BI,Technical
+1224,SQL,Technical
+1225,Python,Technical
+1225,SQL,Technical
+1225,Excel,Technical
+1225,ETL,Technical
+1225,Communication,Soft Skill
+1226,SQL,Technical
+1226,Statistics,Technical
+1226,Pandas,Technical
+1226,Tableau,Technical
+1227,Communication,Soft Skill
+1227,Excel,Technical
+1227,Statistics,Technical
+1227,ETL,Technical
+1227,Tableau,Technical
+1227,Pandas,Technical
+1227,SQL,Technical
+1228,SQL,Technical
+1228,NumPy,Technical
+1228,Statistics,Technical
+1228,Pandas,Technical
+1228,Excel,Technical
+1229,Python,Technical
+1229,Communication,Soft Skill
+1229,Statistics,Technical
+1229,Spark,Technical
+1229,SQL,Technical
+1229,Machine Learning,Technical
+1230,Machine Learning,Technical
+1230,NumPy,Technical
+1230,SQL,Technical
+1230,Statistics,Technical
+1231,Excel,Technical
+1231,SQL,Technical
+1231,Pandas,Technical
+1231,ETL,Technical
+1231,Power BI,Technical
+1232,Power BI,Technical
+1232,Machine Learning,Technical
+1232,Spark,Technical
+1232,Pandas,Technical
+1233,NumPy,Technical
+1233,Python,Technical
+1233,Communication,Soft Skill
+1233,ETL,Technical
+1233,Excel,Technical
+1233,Statistics,Technical
+1234,Statistics,Technical
+1234,Pandas,Technical
+1234,Spark,Technical
+1234,Communication,Soft Skill
+1234,NumPy,Technical
+1234,Excel,Technical
+1235,NumPy,Technical
+1235,Statistics,Technical
+1235,Pandas,Technical
+1235,Python,Technical
+1235,ETL,Technical
+1235,Communication,Soft Skill
+1235,Machine Learning,Technical
+1236,Power BI,Technical
+1236,Statistics,Technical
+1236,Excel,Technical
+1236,Python,Technical
+1237,SQL,Technical
+1237,Pandas,Technical
+1237,NumPy,Technical
+1237,Machine Learning,Technical
+1237,Power BI,Technical
+1238,Pandas,Technical
+1238,Statistics,Technical
+1238,Python,Technical
+1238,Tableau,Technical
+1238,Communication,Soft Skill
+1239,SQL,Technical
+1239,Excel,Technical
+1239,Communication,Soft Skill
+1239,Pandas,Technical
+1239,Machine Learning,Technical
+1239,Power BI,Technical
+1239,Spark,Technical
+1240,SQL,Technical
+1240,Communication,Soft Skill
+1240,ETL,Technical
+1240,Power BI,Technical
+1240,Tableau,Technical
+1241,Power BI,Technical
+1241,ETL,Technical
+1241,Machine Learning,Technical
+1241,Spark,Technical
+1241,SQL,Technical
+1241,Communication,Soft Skill
+1241,Statistics,Technical
+1242,Excel,Technical
+1242,SQL,Technical
+1242,Statistics,Technical
+1242,Power BI,Technical
+1242,ETL,Technical
+1242,Pandas,Technical
+1243,Power BI,Technical
+1243,ETL,Technical
+1243,Spark,Technical
+1243,Tableau,Technical
+1244,Spark,Technical
+1244,Statistics,Technical
+1244,Communication,Soft Skill
+1244,SQL,Technical
+1244,ETL,Technical
+1244,Tableau,Technical
+1245,SQL,Technical
+1245,Power BI,Technical
+1245,Communication,Soft Skill
+1245,ETL,Technical
+1246,Statistics,Technical
+1246,SQL,Technical
+1246,ETL,Technical
+1246,Excel,Technical
+1246,Machine Learning,Technical
+1247,Statistics,Technical
+1247,Tableau,Technical
+1247,Spark,Technical
+1247,Excel,Technical
+1248,Power BI,Technical
+1248,ETL,Technical
+1248,Communication,Soft Skill
+1248,Excel,Technical
+1248,Pandas,Technical
+1248,Machine Learning,Technical
+1249,Excel,Technical
+1249,Communication,Soft Skill
+1249,Statistics,Technical
+1249,Power BI,Technical
+1250,Statistics,Technical
+1250,Excel,Technical
+1250,Python,Technical
+1250,Spark,Technical
+1250,NumPy,Technical
+1250,SQL,Technical
+1251,Pandas,Technical
+1251,NumPy,Technical
+1251,Spark,Technical
+1251,Excel,Technical
+1252,Excel,Technical
+1252,NumPy,Technical
+1252,Python,Technical
+1252,SQL,Technical
+1252,Tableau,Technical
+1253,Machine Learning,Technical
+1253,Python,Technical
+1253,Statistics,Technical
+1253,NumPy,Technical
+1254,Power BI,Technical
+1254,Spark,Technical
+1254,Pandas,Technical
+1254,Machine Learning,Technical
+1254,Tableau,Technical
+1254,Statistics,Technical
+1255,SQL,Technical
+1255,Statistics,Technical
+1255,Spark,Technical
+1255,Pandas,Technical
+1255,Python,Technical
+1256,Python,Technical
+1256,NumPy,Technical
+1256,Spark,Technical
+1256,Tableau,Technical
+1256,Pandas,Technical
+1256,Power BI,Technical
+1257,SQL,Technical
+1257,Tableau,Technical
+1257,NumPy,Technical
+1257,Communication,Soft Skill
+1257,ETL,Technical
+1257,Python,Technical
+1257,Excel,Technical
+1258,Machine Learning,Technical
+1258,SQL,Technical
+1258,Pandas,Technical
+1258,Spark,Technical
+1258,Communication,Soft Skill
+1259,Python,Technical
+1259,NumPy,Technical
+1259,Excel,Technical
+1259,Communication,Soft Skill
+1259,Power BI,Technical
+1260,Communication,Soft Skill
+1260,Tableau,Technical
+1260,Statistics,Technical
+1260,Python,Technical
+1260,Machine Learning,Technical
+1261,Python,Technical
+1261,Pandas,Technical
+1261,Excel,Technical
+1261,Communication,Soft Skill
+1261,Spark,Technical
+1261,SQL,Technical
+1261,Tableau,Technical
+1262,SQL,Technical
+1262,Excel,Technical
+1262,Tableau,Technical
+1262,Pandas,Technical
+1262,ETL,Technical
+1262,Communication,Soft Skill
+1262,Machine Learning,Technical
+1263,Statistics,Technical
+1263,SQL,Technical
+1263,Spark,Technical
+1263,Tableau,Technical
+1263,Machine Learning,Technical
+1263,Excel,Technical
+1264,Spark,Technical
+1264,Pandas,Technical
+1264,Communication,Soft Skill
+1264,Python,Technical
+1264,Power BI,Technical
+1264,NumPy,Technical
+1265,Excel,Technical
+1265,Machine Learning,Technical
+1265,Communication,Soft Skill
+1265,SQL,Technical
+1265,Spark,Technical
+1265,Python,Technical
+1265,Pandas,Technical
+1266,Statistics,Technical
+1266,NumPy,Technical
+1266,Machine Learning,Technical
+1266,Pandas,Technical
+1266,Python,Technical
+1266,Spark,Technical
+1267,Statistics,Technical
+1267,Excel,Technical
+1267,Tableau,Technical
+1267,Python,Technical
+1267,Communication,Soft Skill
+1267,SQL,Technical
+1268,ETL,Technical
+1268,Pandas,Technical
+1268,Machine Learning,Technical
+1268,SQL,Technical
+1268,Communication,Soft Skill
+1268,Power BI,Technical
+1269,Pandas,Technical
+1269,Spark,Technical
+1269,Statistics,Technical
+1269,NumPy,Technical
+1269,Tableau,Technical
+1269,Python,Technical
+1270,Machine Learning,Technical
+1270,ETL,Technical
+1270,Communication,Soft Skill
+1270,Tableau,Technical
+1270,Spark,Technical
+1270,Statistics,Technical
+1271,Power BI,Technical
+1271,Excel,Technical
+1271,Machine Learning,Technical
+1271,Spark,Technical
+1271,SQL,Technical
+1271,Pandas,Technical
+1272,Tableau,Technical
+1272,Spark,Technical
+1272,Pandas,Technical
+1272,Communication,Soft Skill
+1272,Machine Learning,Technical
+1272,Statistics,Technical
+1272,SQL,Technical
+1273,ETL,Technical
+1273,Statistics,Technical
+1273,Machine Learning,Technical
+1273,Tableau,Technical
+1273,Excel,Technical
+1273,Pandas,Technical
+1273,Spark,Technical
+1274,ETL,Technical
+1274,Statistics,Technical
+1274,Python,Technical
+1274,Power BI,Technical
+1274,Spark,Technical
+1275,NumPy,Technical
+1275,SQL,Technical
+1275,Communication,Soft Skill
+1275,Python,Technical
+1276,Excel,Technical
+1276,Spark,Technical
+1276,Power BI,Technical
+1276,Statistics,Technical
+1277,ETL,Technical
+1277,Excel,Technical
+1277,Statistics,Technical
+1277,SQL,Technical
+1277,Machine Learning,Technical
+1277,Power BI,Technical
+1278,Pandas,Technical
+1278,Spark,Technical
+1278,NumPy,Technical
+1278,ETL,Technical
+1278,SQL,Technical
+1278,Communication,Soft Skill
+1278,Tableau,Technical
+1279,ETL,Technical
+1279,Power BI,Technical
+1279,Spark,Technical
+1279,Statistics,Technical
+1280,Tableau,Technical
+1280,Spark,Technical
+1280,NumPy,Technical
+1280,Machine Learning,Technical
+1281,Excel,Technical
+1281,Pandas,Technical
+1281,SQL,Technical
+1281,Power BI,Technical
+1281,Machine Learning,Technical
+1282,Pandas,Technical
+1282,ETL,Technical
+1282,Tableau,Technical
+1282,Machine Learning,Technical
+1283,NumPy,Technical
+1283,Pandas,Technical
+1283,Python,Technical
+1283,Machine Learning,Technical
+1283,Tableau,Technical
+1283,Power BI,Technical
+1283,Statistics,Technical
+1284,Communication,Soft Skill
+1284,Spark,Technical
+1284,Excel,Technical
+1284,Pandas,Technical
+1284,Python,Technical
+1284,Tableau,Technical
+1285,Tableau,Technical
+1285,Machine Learning,Technical
+1285,Power BI,Technical
+1285,Statistics,Technical
+1285,Pandas,Technical
+1286,SQL,Technical
+1286,ETL,Technical
+1286,Python,Technical
+1286,Communication,Soft Skill
+1287,ETL,Technical
+1287,Power BI,Technical
+1287,NumPy,Technical
+1287,Tableau,Technical
+1287,Machine Learning,Technical
+1287,Spark,Technical
+1288,Python,Technical
+1288,SQL,Technical
+1288,ETL,Technical
+1288,Excel,Technical
+1289,Statistics,Technical
+1289,Excel,Technical
+1289,Python,Technical
+1289,Pandas,Technical
+1289,Machine Learning,Technical
+1289,Power BI,Technical
+1290,Excel,Technical
+1290,Python,Technical
+1290,Pandas,Technical
+1290,NumPy,Technical
+1291,NumPy,Technical
+1291,Spark,Technical
+1291,Python,Technical
+1291,Pandas,Technical
+1291,ETL,Technical
+1292,ETL,Technical
+1292,Statistics,Technical
+1292,Machine Learning,Technical
+1292,Communication,Soft Skill
+1292,Python,Technical
+1293,SQL,Technical
+1293,ETL,Technical
+1293,Excel,Technical
+1293,Machine Learning,Technical
+1294,Tableau,Technical
+1294,SQL,Technical
+1294,Machine Learning,Technical
+1294,Power BI,Technical
+1294,Pandas,Technical
+1294,Communication,Soft Skill
+1295,Statistics,Technical
+1295,Python,Technical
+1295,NumPy,Technical
+1295,SQL,Technical
+1295,ETL,Technical
+1295,Power BI,Technical
+1295,Pandas,Technical
+1296,ETL,Technical
+1296,Spark,Technical
+1296,NumPy,Technical
+1296,Statistics,Technical
+1296,Machine Learning,Technical
+1297,Spark,Technical
+1297,NumPy,Technical
+1297,Python,Technical
+1297,Communication,Soft Skill
+1297,Power BI,Technical
+1297,SQL,Technical
+1298,Spark,Technical
+1298,Pandas,Technical
+1298,Python,Technical
+1298,Tableau,Technical
+1298,Power BI,Technical
+1299,SQL,Technical
+1299,ETL,Technical
+1299,Communication,Soft Skill
+1299,Python,Technical
+1299,NumPy,Technical
+1299,Power BI,Technical
+1299,Statistics,Technical
+1300,Communication,Soft Skill
+1300,NumPy,Technical
+1300,Machine Learning,Technical
+1300,Excel,Technical
+1300,Spark,Technical
+1300,Statistics,Technical
+1300,Python,Technical
+1301,Statistics,Technical
+1301,Tableau,Technical
+1301,NumPy,Technical
+1301,Excel,Technical
+1301,Machine Learning,Technical
+1301,Power BI,Technical
+1301,ETL,Technical
+1302,Power BI,Technical
+1302,Communication,Soft Skill
+1302,Tableau,Technical
+1302,Statistics,Technical
+1302,Excel,Technical
+1303,ETL,Technical
+1303,Machine Learning,Technical
+1303,Tableau,Technical
+1303,Pandas,Technical
+1303,SQL,Technical
+1303,Communication,Soft Skill
+1303,NumPy,Technical
+1304,ETL,Technical
+1304,Tableau,Technical
+1304,Excel,Technical
+1304,SQL,Technical
+1304,Spark,Technical
+1304,Python,Technical
+1305,Spark,Technical
+1305,ETL,Technical
+1305,Machine Learning,Technical
+1305,Pandas,Technical
+1305,Power BI,Technical
+1306,SQL,Technical
+1306,Tableau,Technical
+1306,Power BI,Technical
+1306,NumPy,Technical
+1307,Excel,Technical
+1307,Spark,Technical
+1307,Machine Learning,Technical
+1307,Python,Technical
+1308,SQL,Technical
+1308,Statistics,Technical
+1308,NumPy,Technical
+1308,Excel,Technical
+1308,Spark,Technical
+1308,Python,Technical
+1309,Machine Learning,Technical
+1309,Power BI,Technical
+1309,Excel,Technical
+1309,Spark,Technical
+1309,Python,Technical
+1309,Pandas,Technical
+1310,Statistics,Technical
+1310,Spark,Technical
+1310,Tableau,Technical
+1310,Power BI,Technical
+1310,NumPy,Technical
+1310,Communication,Soft Skill
+1311,SQL,Technical
+1311,ETL,Technical
+1311,Statistics,Technical
+1311,Pandas,Technical
+1311,Python,Technical
+1312,NumPy,Technical
+1312,SQL,Technical
+1312,Tableau,Technical
+1312,Power BI,Technical
+1312,Statistics,Technical
+1312,Communication,Soft Skill
+1312,ETL,Technical
+1313,ETL,Technical
+1313,Pandas,Technical
+1313,Python,Technical
+1313,Power BI,Technical
+1313,Spark,Technical
+1314,SQL,Technical
+1314,Excel,Technical
+1314,Tableau,Technical
+1314,Machine Learning,Technical
+1315,Statistics,Technical
+1315,SQL,Technical
+1315,Pandas,Technical
+1315,Python,Technical
+1315,ETL,Technical
+1315,Spark,Technical
+1315,Communication,Soft Skill
+1316,Communication,Soft Skill
+1316,Python,Technical
+1316,Tableau,Technical
+1316,NumPy,Technical
+1316,Pandas,Technical
+1316,Power BI,Technical
+1317,ETL,Technical
+1317,Excel,Technical
+1317,Tableau,Technical
+1317,Statistics,Technical
+1317,SQL,Technical
+1317,Communication,Soft Skill
+1318,Tableau,Technical
+1318,Power BI,Technical
+1318,Statistics,Technical
+1318,ETL,Technical
+1319,Excel,Technical
+1319,ETL,Technical
+1319,Communication,Soft Skill
+1319,SQL,Technical
+1320,Spark,Technical
+1320,Communication,Soft Skill
+1320,NumPy,Technical
+1320,Statistics,Technical
+1320,Machine Learning,Technical
+1321,Statistics,Technical
+1321,Communication,Soft Skill
+1321,Tableau,Technical
+1321,Excel,Technical
+1321,Spark,Technical
+1321,Pandas,Technical
+1321,Machine Learning,Technical
+1322,Tableau,Technical
+1322,Statistics,Technical
+1322,Excel,Technical
+1322,ETL,Technical
+1322,NumPy,Technical
+1322,Power BI,Technical
+1322,Pandas,Technical
+1323,Machine Learning,Technical
+1323,Power BI,Technical
+1323,Tableau,Technical
+1323,Python,Technical
+1323,Spark,Technical
+1324,Machine Learning,Technical
+1324,Tableau,Technical
+1324,Spark,Technical
+1324,Communication,Soft Skill
+1325,Machine Learning,Technical
+1325,Spark,Technical
+1325,Python,Technical
+1325,Pandas,Technical
+1325,Statistics,Technical
+1325,Tableau,Technical
+1325,SQL,Technical
+1326,Spark,Technical
+1326,NumPy,Technical
+1326,Statistics,Technical
+1326,SQL,Technical
+1326,Power BI,Technical
+1327,Machine Learning,Technical
+1327,Statistics,Technical
+1327,Pandas,Technical
+1327,NumPy,Technical
+1327,Spark,Technical
+1328,Communication,Soft Skill
+1328,Machine Learning,Technical
+1328,Spark,Technical
+1328,Excel,Technical
+1328,Pandas,Technical
+1328,Statistics,Technical
+1329,NumPy,Technical
+1329,Spark,Technical
+1329,Communication,Soft Skill
+1329,SQL,Technical
+1329,Excel,Technical
+1329,Power BI,Technical
+1330,ETL,Technical
+1330,Power BI,Technical
+1330,Pandas,Technical
+1330,Statistics,Technical
+1331,SQL,Technical
+1331,Power BI,Technical
+1331,Spark,Technical
+1331,Excel,Technical
+1331,Machine Learning,Technical
+1331,Python,Technical
+1331,Statistics,Technical
+1332,Spark,Technical
+1332,ETL,Technical
+1332,Tableau,Technical
+1332,Python,Technical
+1333,Communication,Soft Skill
+1333,ETL,Technical
+1333,Machine Learning,Technical
+1333,Tableau,Technical
+1333,Excel,Technical
+1334,Power BI,Technical
+1334,Machine Learning,Technical
+1334,ETL,Technical
+1334,Pandas,Technical
+1335,Python,Technical
+1335,NumPy,Technical
+1335,Excel,Technical
+1335,Machine Learning,Technical
+1336,NumPy,Technical
+1336,Pandas,Technical
+1336,Statistics,Technical
+1336,Python,Technical
+1336,ETL,Technical
+1337,Power BI,Technical
+1337,SQL,Technical
+1337,ETL,Technical
+1337,Machine Learning,Technical
+1337,Python,Technical
+1337,Tableau,Technical
+1338,Tableau,Technical
+1338,Machine Learning,Technical
+1338,Pandas,Technical
+1338,Statistics,Technical
+1338,Spark,Technical
+1338,ETL,Technical
+1339,Tableau,Technical
+1339,Communication,Soft Skill
+1339,Statistics,Technical
+1339,Pandas,Technical
+1339,Excel,Technical
+1339,Machine Learning,Technical
+1340,Statistics,Technical
+1340,Machine Learning,Technical
+1340,Communication,Soft Skill
+1340,SQL,Technical
+1340,Excel,Technical
+1340,Power BI,Technical
+1340,Spark,Technical
+1341,Statistics,Technical
+1341,Python,Technical
+1341,Communication,Soft Skill
+1341,SQL,Technical
+1341,Pandas,Technical
+1342,NumPy,Technical
+1342,SQL,Technical
+1342,Power BI,Technical
+1342,Machine Learning,Technical
+1342,Tableau,Technical
+1342,Python,Technical
+1342,ETL,Technical
+1343,ETL,Technical
+1343,SQL,Technical
+1343,Excel,Technical
+1343,Python,Technical
+1343,Tableau,Technical
+1344,Python,Technical
+1344,Machine Learning,Technical
+1344,Tableau,Technical
+1344,ETL,Technical
+1345,Communication,Soft Skill
+1345,SQL,Technical
+1345,Tableau,Technical
+1345,Excel,Technical
+1345,Pandas,Technical
+1345,Spark,Technical
+1345,ETL,Technical
+1346,Spark,Technical
+1346,NumPy,Technical
+1346,Pandas,Technical
+1346,ETL,Technical
+1346,Power BI,Technical
+1346,Communication,Soft Skill
+1347,ETL,Technical
+1347,Power BI,Technical
+1347,Statistics,Technical
+1347,Pandas,Technical
+1347,Communication,Soft Skill
+1348,Python,Technical
+1348,Machine Learning,Technical
+1348,Excel,Technical
+1348,NumPy,Technical
+1348,Statistics,Technical
+1348,Communication,Soft Skill
+1349,Spark,Technical
+1349,Power BI,Technical
+1349,Tableau,Technical
+1349,ETL,Technical
+1349,Machine Learning,Technical
+1350,Communication,Soft Skill
+1350,SQL,Technical
+1350,Machine Learning,Technical
+1350,ETL,Technical
+1350,NumPy,Technical
+1350,Excel,Technical
+1350,Tableau,Technical
+1351,SQL,Technical
+1351,Machine Learning,Technical
+1351,Pandas,Technical
+1351,NumPy,Technical
+1351,Spark,Technical
+1352,Spark,Technical
+1352,SQL,Technical
+1352,ETL,Technical
+1352,Power BI,Technical
+1352,Pandas,Technical
+1352,Tableau,Technical
+1353,Communication,Soft Skill
+1353,Statistics,Technical
+1353,ETL,Technical
+1353,Excel,Technical
+1353,NumPy,Technical
+1353,Power BI,Technical
+1353,Python,Technical
+1354,Python,Technical
+1354,Tableau,Technical
+1354,Power BI,Technical
+1354,Machine Learning,Technical
+1354,Pandas,Technical
+1355,NumPy,Technical
+1355,Excel,Technical
+1355,Machine Learning,Technical
+1355,Communication,Soft Skill
+1355,Statistics,Technical
+1355,Pandas,Technical
+1355,Power BI,Technical
+1356,Tableau,Technical
+1356,NumPy,Technical
+1356,Python,Technical
+1356,ETL,Technical
+1356,Statistics,Technical
+1357,Communication,Soft Skill
+1357,Spark,Technical
+1357,Machine Learning,Technical
+1357,Excel,Technical
+1357,Tableau,Technical
+1358,NumPy,Technical
+1358,ETL,Technical
+1358,Excel,Technical
+1358,Communication,Soft Skill
+1358,Statistics,Technical
+1358,Power BI,Technical
+1359,ETL,Technical
+1359,Tableau,Technical
+1359,Spark,Technical
+1359,Pandas,Technical
+1359,Communication,Soft Skill
+1359,Power BI,Technical
+1360,ETL,Technical
+1360,Tableau,Technical
+1360,Python,Technical
+1360,Power BI,Technical
+1360,Excel,Technical
+1361,Python,Technical
+1361,Tableau,Technical
+1361,Communication,Soft Skill
+1361,Excel,Technical
+1362,Excel,Technical
+1362,Machine Learning,Technical
+1362,Spark,Technical
+1362,SQL,Technical
+1362,ETL,Technical
+1363,Spark,Technical
+1363,Machine Learning,Technical
+1363,Excel,Technical
+1363,NumPy,Technical
+1363,Pandas,Technical
+1364,Statistics,Technical
+1364,Pandas,Technical
+1364,Tableau,Technical
+1364,Excel,Technical
+1364,Communication,Soft Skill
+1364,SQL,Technical
+1365,NumPy,Technical
+1365,Tableau,Technical
+1365,SQL,Technical
+1365,Pandas,Technical
+1365,ETL,Technical
+1365,Spark,Technical
+1365,Python,Technical
+1366,Excel,Technical
+1366,ETL,Technical
+1366,Pandas,Technical
+1366,Communication,Soft Skill
+1366,Power BI,Technical
+1367,ETL,Technical
+1367,Machine Learning,Technical
+1367,Tableau,Technical
+1367,Pandas,Technical
+1367,Power BI,Technical
+1367,Spark,Technical
+1368,Spark,Technical
+1368,Communication,Soft Skill
+1368,NumPy,Technical
+1368,Power BI,Technical
+1368,Statistics,Technical
+1368,SQL,Technical
+1369,Spark,Technical
+1369,SQL,Technical
+1369,Power BI,Technical
+1369,Python,Technical
+1369,Excel,Technical
+1369,ETL,Technical
+1369,Communication,Soft Skill
+1370,Python,Technical
+1370,Excel,Technical
+1370,SQL,Technical
+1370,Tableau,Technical
+1370,Pandas,Technical
+1370,Communication,Soft Skill
+1371,NumPy,Technical
+1371,Power BI,Technical
+1371,SQL,Technical
+1371,ETL,Technical
+1371,Spark,Technical
+1371,Statistics,Technical
+1371,Communication,Soft Skill
+1372,Spark,Technical
+1372,Machine Learning,Technical
+1372,ETL,Technical
+1372,Python,Technical
+1373,ETL,Technical
+1373,Pandas,Technical
+1373,Statistics,Technical
+1373,SQL,Technical
+1373,Excel,Technical
+1374,Spark,Technical
+1374,Communication,Soft Skill
+1374,Excel,Technical
+1374,Statistics,Technical
+1374,Python,Technical
+1374,NumPy,Technical
+1374,Pandas,Technical
+1375,Excel,Technical
+1375,NumPy,Technical
+1375,Power BI,Technical
+1375,Statistics,Technical
+1376,SQL,Technical
+1376,NumPy,Technical
+1376,ETL,Technical
+1376,Machine Learning,Technical
+1376,Tableau,Technical
+1376,Communication,Soft Skill
+1377,Communication,Soft Skill
+1377,Machine Learning,Technical
+1377,Excel,Technical
+1377,Python,Technical
+1377,Spark,Technical
+1377,Power BI,Technical
+1378,SQL,Technical
+1378,Communication,Soft Skill
+1378,Statistics,Technical
+1378,Power BI,Technical
+1378,ETL,Technical
+1379,Communication,Soft Skill
+1379,Tableau,Technical
+1379,Statistics,Technical
+1379,Pandas,Technical
+1379,Spark,Technical
+1380,NumPy,Technical
+1380,Power BI,Technical
+1380,Python,Technical
+1380,SQL,Technical
+1381,Power BI,Technical
+1381,ETL,Technical
+1381,NumPy,Technical
+1381,Python,Technical
+1382,Spark,Technical
+1382,Python,Technical
+1382,Tableau,Technical
+1382,ETL,Technical
+1383,Machine Learning,Technical
+1383,ETL,Technical
+1383,Power BI,Technical
+1383,Excel,Technical
+1383,Pandas,Technical
+1384,Machine Learning,Technical
+1384,Pandas,Technical
+1384,Spark,Technical
+1384,Statistics,Technical
+1384,Excel,Technical
+1385,Spark,Technical
+1385,Statistics,Technical
+1385,Communication,Soft Skill
+1385,Power BI,Technical
+1385,Machine Learning,Technical
+1385,NumPy,Technical
+1385,Tableau,Technical
+1386,Communication,Soft Skill
+1386,SQL,Technical
+1386,Machine Learning,Technical
+1386,Excel,Technical
+1386,Tableau,Technical
+1386,ETL,Technical
+1387,Python,Technical
+1387,SQL,Technical
+1387,NumPy,Technical
+1387,Statistics,Technical
+1387,Excel,Technical
+1388,Communication,Soft Skill
+1388,Power BI,Technical
+1388,Python,Technical
+1388,Statistics,Technical
+1388,NumPy,Technical
+1388,Spark,Technical
+1388,ETL,Technical
+1389,Statistics,Technical
+1389,Spark,Technical
+1389,Pandas,Technical
+1389,Communication,Soft Skill
+1390,Statistics,Technical
+1390,Machine Learning,Technical
+1390,Communication,Soft Skill
+1390,Excel,Technical
+1391,Power BI,Technical
+1391,Pandas,Technical
+1391,Tableau,Technical
+1391,ETL,Technical
+1392,Tableau,Technical
+1392,Python,Technical
+1392,Pandas,Technical
+1392,Machine Learning,Technical
+1392,Communication,Soft Skill
+1392,NumPy,Technical
+1392,Statistics,Technical
+1393,Power BI,Technical
+1393,Python,Technical
+1393,Tableau,Technical
+1393,Pandas,Technical
+1393,Statistics,Technical
+1394,Statistics,Technical
+1394,Spark,Technical
+1394,Communication,Soft Skill
+1394,SQL,Technical
+1394,Tableau,Technical
+1395,Excel,Technical
+1395,Python,Technical
+1395,ETL,Technical
+1395,SQL,Technical
+1395,Power BI,Technical
+1395,Tableau,Technical
+1396,SQL,Technical
+1396,Statistics,Technical
+1396,Power BI,Technical
+1396,Machine Learning,Technical
+1396,Communication,Soft Skill
+1396,Python,Technical
+1396,Tableau,Technical
+1397,Pandas,Technical
+1397,Communication,Soft Skill
+1397,Machine Learning,Technical
+1397,SQL,Technical
+1398,ETL,Technical
+1398,SQL,Technical
+1398,Python,Technical
+1398,Pandas,Technical
+1398,Tableau,Technical
+1398,Statistics,Technical
+1398,Machine Learning,Technical
+1399,Statistics,Technical
+1399,NumPy,Technical
+1399,Communication,Soft Skill
+1399,Machine Learning,Technical
+1400,Statistics,Technical
+1400,NumPy,Technical
+1400,Pandas,Technical
+1400,Excel,Technical
+1400,SQL,Technical
+1400,Machine Learning,Technical
+1401,Pandas,Technical
+1401,SQL,Technical
+1401,Machine Learning,Technical
+1401,Tableau,Technical
+1401,Power BI,Technical
+1401,Python,Technical
+1402,Pandas,Technical
+1402,Power BI,Technical
+1402,Communication,Soft Skill
+1402,Excel,Technical
+1402,Spark,Technical
+1403,Excel,Technical
+1403,Tableau,Technical
+1403,Machine Learning,Technical
+1403,Spark,Technical
+1403,Pandas,Technical
+1404,Statistics,Technical
+1404,Excel,Technical
+1404,SQL,Technical
+1404,Spark,Technical
+1404,Pandas,Technical
+1405,Communication,Soft Skill
+1405,Spark,Technical
+1405,Tableau,Technical
+1405,Power BI,Technical
+1406,Spark,Technical
+1406,ETL,Technical
+1406,Statistics,Technical
+1406,Excel,Technical
+1406,Pandas,Technical
+1406,Power BI,Technical
+1406,NumPy,Technical
+1407,Spark,Technical
+1407,ETL,Technical
+1407,Power BI,Technical
+1407,Communication,Soft Skill
+1407,Python,Technical
+1408,Spark,Technical
+1408,Statistics,Technical
+1408,Pandas,Technical
+1408,Machine Learning,Technical
+1408,SQL,Technical
+1408,Tableau,Technical
+1408,NumPy,Technical
+1409,Machine Learning,Technical
+1409,ETL,Technical
+1409,SQL,Technical
+1409,Power BI,Technical
+1409,Tableau,Technical
+1409,Spark,Technical
+1409,Pandas,Technical
+1410,NumPy,Technical
+1410,ETL,Technical
+1410,Spark,Technical
+1410,Python,Technical
+1410,Machine Learning,Technical
+1411,NumPy,Technical
+1411,Communication,Soft Skill
+1411,Power BI,Technical
+1411,Spark,Technical
+1411,Python,Technical
+1412,Python,Technical
+1412,Machine Learning,Technical
+1412,Pandas,Technical
+1412,ETL,Technical
+1412,Excel,Technical
+1412,Power BI,Technical
+1413,Excel,Technical
+1413,SQL,Technical
+1413,Pandas,Technical
+1413,Tableau,Technical
+1413,Machine Learning,Technical
+1414,SQL,Technical
+1414,NumPy,Technical
+1414,ETL,Technical
+1414,Communication,Soft Skill
+1414,Spark,Technical
+1414,Tableau,Technical
+1415,Python,Technical
+1415,Communication,Soft Skill
+1415,ETL,Technical
+1415,SQL,Technical
+1415,Power BI,Technical
+1415,Tableau,Technical
+1415,Excel,Technical
+1416,Excel,Technical
+1416,SQL,Technical
+1416,Communication,Soft Skill
+1416,Tableau,Technical
+1417,NumPy,Technical
+1417,Communication,Soft Skill
+1417,Statistics,Technical
+1417,SQL,Technical
+1417,Python,Technical
+1418,NumPy,Technical
+1418,Excel,Technical
+1418,Python,Technical
+1418,Tableau,Technical
+1418,Statistics,Technical
+1418,Machine Learning,Technical
+1419,NumPy,Technical
+1419,Communication,Soft Skill
+1419,Tableau,Technical
+1419,Pandas,Technical
+1420,NumPy,Technical
+1420,Excel,Technical
+1420,Communication,Soft Skill
+1420,Power BI,Technical
+1420,Tableau,Technical
+1420,Python,Technical
+1420,SQL,Technical
+1421,Statistics,Technical
+1421,Spark,Technical
+1421,Machine Learning,Technical
+1421,Power BI,Technical
+1422,SQL,Technical
+1422,Python,Technical
+1422,Statistics,Technical
+1422,Communication,Soft Skill
+1422,Pandas,Technical
+1422,Machine Learning,Technical
+1423,SQL,Technical
+1423,ETL,Technical
+1423,Excel,Technical
+1423,NumPy,Technical
+1423,Communication,Soft Skill
+1423,Statistics,Technical
+1423,Power BI,Technical
+1424,Machine Learning,Technical
+1424,Spark,Technical
+1424,SQL,Technical
+1424,Power BI,Technical
+1424,Statistics,Technical
+1424,Pandas,Technical
+1425,Communication,Soft Skill
+1425,Spark,Technical
+1425,Pandas,Technical
+1425,Excel,Technical
+1425,Python,Technical
+1426,NumPy,Technical
+1426,Tableau,Technical
+1426,Power BI,Technical
+1426,Machine Learning,Technical
+1426,ETL,Technical
+1426,Python,Technical
+1427,Power BI,Technical
+1427,Statistics,Technical
+1427,NumPy,Technical
+1427,Machine Learning,Technical
+1427,Tableau,Technical
+1428,Pandas,Technical
+1428,Machine Learning,Technical
+1428,Python,Technical
+1428,SQL,Technical
+1428,Tableau,Technical
+1428,ETL,Technical
+1428,Statistics,Technical
+1429,SQL,Technical
+1429,Communication,Soft Skill
+1429,Tableau,Technical
+1429,Power BI,Technical
+1429,Statistics,Technical
+1429,Python,Technical
+1430,Tableau,Technical
+1430,Python,Technical
+1430,SQL,Technical
+1430,Machine Learning,Technical
+1430,ETL,Technical
+1431,Excel,Technical
+1431,Python,Technical
+1431,Tableau,Technical
+1431,Statistics,Technical
+1431,NumPy,Technical
+1432,Pandas,Technical
+1432,Spark,Technical
+1432,Excel,Technical
+1432,NumPy,Technical
+1433,Communication,Soft Skill
+1433,Excel,Technical
+1433,Python,Technical
+1433,NumPy,Technical
+1433,Spark,Technical
+1433,Power BI,Technical
+1433,ETL,Technical
+1434,Excel,Technical
+1434,ETL,Technical
+1434,Statistics,Technical
+1434,Communication,Soft Skill
+1434,NumPy,Technical
+1434,Power BI,Technical
+1434,SQL,Technical
+1435,Machine Learning,Technical
+1435,Python,Technical
+1435,Pandas,Technical
+1435,ETL,Technical
+1435,Statistics,Technical
+1436,Machine Learning,Technical
+1436,Excel,Technical
+1436,NumPy,Technical
+1436,Pandas,Technical
+1436,Python,Technical
+1437,ETL,Technical
+1437,Spark,Technical
+1437,Python,Technical
+1437,NumPy,Technical
+1437,Communication,Soft Skill
+1438,Python,Technical
+1438,Communication,Soft Skill
+1438,Spark,Technical
+1438,Pandas,Technical
+1438,Statistics,Technical
+1438,Power BI,Technical
+1438,NumPy,Technical
+1439,NumPy,Technical
+1439,Machine Learning,Technical
+1439,Tableau,Technical
+1439,Pandas,Technical
+1439,Spark,Technical
+1440,Communication,Soft Skill
+1440,SQL,Technical
+1440,Spark,Technical
+1440,Machine Learning,Technical
+1441,Python,Technical
+1441,Tableau,Technical
+1441,SQL,Technical
+1441,Power BI,Technical
+1441,Pandas,Technical
+1441,Statistics,Technical
+1442,NumPy,Technical
+1442,Excel,Technical
+1442,Power BI,Technical
+1442,Machine Learning,Technical
+1442,Pandas,Technical
+1443,ETL,Technical
+1443,SQL,Technical
+1443,Excel,Technical
+1443,NumPy,Technical
+1444,Communication,Soft Skill
+1444,Excel,Technical
+1444,NumPy,Technical
+1444,Machine Learning,Technical
+1444,Pandas,Technical
+1444,Tableau,Technical
+1444,Power BI,Technical
+1445,Spark,Technical
+1445,Machine Learning,Technical
+1445,Tableau,Technical
+1445,Pandas,Technical
+1445,Statistics,Technical
+1446,Spark,Technical
+1446,Machine Learning,Technical
+1446,Tableau,Technical
+1446,NumPy,Technical
+1446,Python,Technical
+1447,ETL,Technical
+1447,Spark,Technical
+1447,Machine Learning,Technical
+1447,Tableau,Technical
+1448,Pandas,Technical
+1448,Statistics,Technical
+1448,Tableau,Technical
+1448,Communication,Soft Skill
+1448,Excel,Technical
+1448,SQL,Technical
+1449,ETL,Technical
+1449,Tableau,Technical
+1449,Communication,Soft Skill
+1449,SQL,Technical
+1450,Tableau,Technical
+1450,Spark,Technical
+1450,SQL,Technical
+1450,Python,Technical
+1450,Excel,Technical
+1450,ETL,Technical
+1451,Machine Learning,Technical
+1451,SQL,Technical
+1451,Statistics,Technical
+1451,Python,Technical
+1451,Excel,Technical
+1452,Power BI,Technical
+1452,Communication,Soft Skill
+1452,Statistics,Technical
+1452,SQL,Technical
+1452,Tableau,Technical
+1453,Pandas,Technical
+1453,ETL,Technical
+1453,Spark,Technical
+1453,NumPy,Technical
+1453,Tableau,Technical
+1454,Python,Technical
+1454,Machine Learning,Technical
+1454,Statistics,Technical
+1454,Pandas,Technical
+1455,NumPy,Technical
+1455,ETL,Technical
+1455,Power BI,Technical
+1455,Communication,Soft Skill
+1455,Statistics,Technical
+1455,Spark,Technical
+1455,Pandas,Technical
+1456,Machine Learning,Technical
+1456,Python,Technical
+1456,NumPy,Technical
+1456,Statistics,Technical
+1457,Communication,Soft Skill
+1457,ETL,Technical
+1457,Python,Technical
+1457,Spark,Technical
+1457,Machine Learning,Technical
+1458,Tableau,Technical
+1458,Spark,Technical
+1458,NumPy,Technical
+1458,Python,Technical
+1458,Communication,Soft Skill
+1459,Pandas,Technical
+1459,Statistics,Technical
+1459,SQL,Technical
+1459,Tableau,Technical
+1459,Machine Learning,Technical
+1459,Python,Technical
+1459,Power BI,Technical
+1460,Power BI,Technical
+1460,Communication,Soft Skill
+1460,Python,Technical
+1460,NumPy,Technical
+1460,Tableau,Technical
+1460,SQL,Technical
+1460,Pandas,Technical
+1461,SQL,Technical
+1461,ETL,Technical
+1461,Pandas,Technical
+1461,Tableau,Technical
+1462,Spark,Technical
+1462,Python,Technical
+1462,Machine Learning,Technical
+1462,Power BI,Technical
+1462,SQL,Technical
+1462,Communication,Soft Skill
+1462,Statistics,Technical
+1463,Statistics,Technical
+1463,Machine Learning,Technical
+1463,Spark,Technical
+1463,Python,Technical
+1464,Tableau,Technical
+1464,Pandas,Technical
+1464,Python,Technical
+1464,Statistics,Technical
+1464,NumPy,Technical
+1465,NumPy,Technical
+1465,Pandas,Technical
+1465,Python,Technical
+1465,Machine Learning,Technical
+1465,Tableau,Technical
+1466,Python,Technical
+1466,Power BI,Technical
+1466,Machine Learning,Technical
+1466,NumPy,Technical
+1466,Excel,Technical
+1466,Statistics,Technical
+1466,Tableau,Technical
+1467,Power BI,Technical
+1467,ETL,Technical
+1467,Excel,Technical
+1467,SQL,Technical
+1468,Python,Technical
+1468,NumPy,Technical
+1468,Communication,Soft Skill
+1468,Power BI,Technical
+1469,Statistics,Technical
+1469,Power BI,Technical
+1469,SQL,Technical
+1469,Excel,Technical
+1469,Spark,Technical
+1470,NumPy,Technical
+1470,Power BI,Technical
+1470,Communication,Soft Skill
+1470,SQL,Technical
+1470,Excel,Technical
+1471,Python,Technical
+1471,ETL,Technical
+1471,Communication,Soft Skill
+1471,Tableau,Technical
+1471,Pandas,Technical
+1472,Power BI,Technical
+1472,Excel,Technical
+1472,Communication,Soft Skill
+1472,SQL,Technical
+1472,ETL,Technical
+1472,Statistics,Technical
+1472,Spark,Technical
+1473,Machine Learning,Technical
+1473,Python,Technical
+1473,Communication,Soft Skill
+1473,Statistics,Technical
+1474,Power BI,Technical
+1474,Python,Technical
+1474,Excel,Technical
+1474,NumPy,Technical
+1475,Tableau,Technical
+1475,Statistics,Technical
+1475,Communication,Soft Skill
+1475,NumPy,Technical
+1475,SQL,Technical
+1475,Machine Learning,Technical
+1475,ETL,Technical
+1476,Spark,Technical
+1476,NumPy,Technical
+1476,Communication,Soft Skill
+1476,Statistics,Technical
+1476,Pandas,Technical
+1477,Pandas,Technical
+1477,Power BI,Technical
+1477,Python,Technical
+1477,NumPy,Technical
+1477,Machine Learning,Technical
+1478,NumPy,Technical
+1478,Power BI,Technical
+1478,Statistics,Technical
+1478,Tableau,Technical
+1478,ETL,Technical
+1479,Excel,Technical
+1479,Statistics,Technical
+1479,Power BI,Technical
+1479,Tableau,Technical
+1479,Spark,Technical
+1479,Pandas,Technical
+1479,ETL,Technical
+1480,NumPy,Technical
+1480,Tableau,Technical
+1480,SQL,Technical
+1480,Pandas,Technical
+1480,Power BI,Technical
+1480,Python,Technical
+1480,Excel,Technical
+1481,Spark,Technical
+1481,Machine Learning,Technical
+1481,SQL,Technical
+1481,Pandas,Technical
+1481,ETL,Technical
+1481,Power BI,Technical
+1481,Statistics,Technical
+1482,Power BI,Technical
+1482,Excel,Technical
+1482,Statistics,Technical
+1482,Tableau,Technical
+1482,Spark,Technical
+1482,Communication,Soft Skill
+1482,SQL,Technical
+1483,NumPy,Technical
+1483,Spark,Technical
+1483,Excel,Technical
+1483,Pandas,Technical
+1484,Tableau,Technical
+1484,Pandas,Technical
+1484,Spark,Technical
+1484,Machine Learning,Technical
+1485,Python,Technical
+1485,Pandas,Technical
+1485,Statistics,Technical
+1485,NumPy,Technical
+1486,Excel,Technical
+1486,Statistics,Technical
+1486,Power BI,Technical
+1486,Machine Learning,Technical
+1486,Python,Technical
+1487,Tableau,Technical
+1487,SQL,Technical
+1487,Python,Technical
+1487,Statistics,Technical
+1487,Machine Learning,Technical
+1487,Power BI,Technical
+1487,Pandas,Technical
+1488,Communication,Soft Skill
+1488,Statistics,Technical
+1488,Python,Technical
+1488,Power BI,Technical
+1488,NumPy,Technical
+1488,SQL,Technical
+1488,Pandas,Technical
+1489,NumPy,Technical
+1489,Excel,Technical
+1489,Power BI,Technical
+1489,Machine Learning,Technical
+1489,SQL,Technical
+1490,Tableau,Technical
+1490,Power BI,Technical
+1490,Python,Technical
+1490,SQL,Technical
+1491,NumPy,Technical
+1491,Communication,Soft Skill
+1491,Machine Learning,Technical
+1491,ETL,Technical
+1491,Spark,Technical
+1491,Power BI,Technical
+1492,SQL,Technical
+1492,Excel,Technical
+1492,Statistics,Technical
+1492,Tableau,Technical
+1492,NumPy,Technical
+1492,Python,Technical
+1493,Excel,Technical
+1493,Power BI,Technical
+1493,Python,Technical
+1493,SQL,Technical
+1493,Statistics,Technical
+1494,Statistics,Technical
+1494,Excel,Technical
+1494,Spark,Technical
+1494,NumPy,Technical
+1494,ETL,Technical
+1494,Tableau,Technical
+1495,Spark,Technical
+1495,Machine Learning,Technical
+1495,ETL,Technical
+1495,Statistics,Technical
+1496,Statistics,Technical
+1496,Python,Technical
+1496,NumPy,Technical
+1496,SQL,Technical
+1496,Excel,Technical
+1496,Spark,Technical
+1496,Tableau,Technical
+1497,SQL,Technical
+1497,Communication,Soft Skill
+1497,Power BI,Technical
+1497,Machine Learning,Technical
+1497,ETL,Technical
+1497,Pandas,Technical
+1498,Machine Learning,Technical
+1498,Pandas,Technical
+1498,Power BI,Technical
+1498,NumPy,Technical
+1499,Pandas,Technical
+1499,Statistics,Technical
+1499,SQL,Technical
+1499,Tableau,Technical
+1499,ETL,Technical
+1499,Excel,Technical
+1500,Tableau,Technical
+1500,Excel,Technical
+1500,Pandas,Technical
+1500,Communication,Soft Skill
+1500,ETL,Technical
+1500,Machine Learning,Technical
+1500,Spark,Technical
